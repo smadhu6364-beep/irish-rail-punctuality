@@ -15,7 +15,7 @@ vars:
 models:
   irish_rail:
     staging:
-      +materialized: view
+      +materialized: table  # a table, so tools outside transform/ can read it
     intermediate:
       +materialized: table
     marts:
