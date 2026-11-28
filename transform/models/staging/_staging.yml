@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_snapshots
+    description: Every train seen on every station board in every snapshot, with clean types.
+    columns:
+      - name: snapshot_at
+        description: When we asked the API (UTC).
+        tests: [not_null]
+      - name: train_code
+        tests: [not_null]
+      - name: station_code
+        tests:
+          - not_null
+          - accepted_values:
+              values: [CNLLY, PERSE, TARA, HSTON, BRAY, DLERY, HOWTH, MHIDE, MYNTH, DGHDA, KDARE, CORK, GALWY, LMRCK]
+      - name: train_date
+        tests: [not_null]
+      - name: late_min
+        description: Minutes late at the time of the snapshot. Negative means early.
