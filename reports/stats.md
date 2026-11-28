@@ -6,8 +6,8 @@ Based on 59 train-station delays collected so far. Delay is minutes late, with e
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| DART | 18 | 0.67 | 0.22 to 1.22 | 100.0% |
-| Other trains | 41 | 5.41 | 3.27 to 8.15 | 65.9% |
+| DART | 18 | 0.67 | 0.17 to 1.22 | 100.0% |
+| Other trains | 41 | 5.41 | 3.27 to 8.32 | 65.9% |
 
 **Result:** Not enough data yet (need 30 trains in each group).
 
@@ -16,7 +16,7 @@ Based on 59 train-station delays collected so far. Delay is minutes late, with e
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
 | Peak | 0 | n/a | n/a to n/a | n/a% |
-| Off-peak | 59 | 3.97 | 2.41 to 5.97 | 76.3% |
+| Off-peak | 59 | 3.97 | 2.32 to 6.00 | 76.3% |
 
 **Result:** Not enough data yet (need 30 trains in each group).
 
@@ -24,7 +24,7 @@ Based on 59 train-station delays collected so far. Delay is minutes late, with e
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Weekend | 59 | 3.97 | 2.41 to 5.97 | 76.3% |
+| Weekend | 59 | 3.97 | 2.32 to 6.00 | 76.3% |
 | Weekday | 0 | n/a | n/a to n/a | n/a% |
 
 **Result:** Not enough data yet (need 30 trains in each group).
