@@ -24,8 +24,10 @@ Irish Rail publishes live departure boards but no open history of delays. This p
 
 - [x] Phase 1: collector and scheduled GitHub Action
 - [x] Phase 2: SQL models in dbt
-- [ ] Phase 3: statistical tests
-- [ ] Phase 4: dashboard
+- [x] Phase 3: statistical tests
+- [x] Phase 4: dashboard
+
+**Live dashboard:** https://madhu.is-a.dev/irish-rail-punctuality/ (rebuilt every morning)
 
 ## SQL models (dbt + DuckDB)
 
@@ -43,6 +45,25 @@ pip install -r requirements-models.txt
 cd transform
 dbt build --profiles-dir .
 ```
+
+## Statistical tests
+
+`analysis/stats.py` answers three questions by comparing two groups of trains each time:
+
+| Question | Groups |
+|---|---|
+| Are DART trains more punctual? | DART vs all other trains |
+| Is the weekday peak worse? | 07:00 to 09:59 and 16:00 to 18:59 on weekdays vs other times |
+| Do weekends differ? | Saturday and Sunday vs weekdays |
+
+Delays are skewed (most trains are on time, a few are very late), so each comparison uses:
+
+- a **Mann-Whitney U test** instead of a t-test,
+- a **95% bootstrap confidence interval** for each group's mean delay,
+- a **rank-biserial effect size**, so a tiny but significant gap is not oversold,
+- a minimum of 30 trains per group before any test is run.
+
+Latest results: [reports/stats.md](reports/stats.md).
 
 ## Run it locally
 
