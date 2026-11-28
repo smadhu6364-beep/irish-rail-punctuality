@@ -4,3 +4,6 @@ __pycache__/
 *.duckdb
 *.duckdb.wal
 VALIDATION_REPORT.md
+target/
+dbt_packages/
+logs/

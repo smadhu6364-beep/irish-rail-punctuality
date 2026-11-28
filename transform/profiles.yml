@@ -1,0 +1,7 @@
+irish_rail:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: irish_rail.duckdb
+      threads: 4
