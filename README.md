@@ -23,9 +23,26 @@ Irish Rail publishes live departure boards but no open history of delays. This p
 ## Status
 
 - [x] Phase 1: collector and scheduled GitHub Action
-- [ ] Phase 2: SQL models in dbt
+- [x] Phase 2: SQL models in dbt
 - [ ] Phase 3: statistical tests
 - [ ] Phase 4: dashboard
+
+## SQL models (dbt + DuckDB)
+
+| Layer | Model | What it does |
+|---|---|---|
+| Staging | `stg_snapshots` | Reads every snapshot CSV, fixes types, and turns "00:00" placeholder times into blanks |
+| Intermediate | `int_train_station_final` | Keeps the last delay seen for each train at each station, using `row_number()` over a window. Trains still waiting at their origin ("No Information") always report 0 minutes late, so they are left out |
+| Marts | `fct_train_delays` | Adds hour, weekday, peak and on-time flags (within 5 and 10 minutes) |
+| Marts | `agg_station_punctuality` | Average, median and 90th percentile delay, and share on time, by station and train type |
+
+Every model has dbt tests (not null, accepted values, one row per train per station per day). They run in GitHub Actions every morning on all data collected so far.
+
+```bash
+pip install -r requirements-models.txt
+cd transform
+dbt build --profiles-dir .
+```
 
 ## Run it locally
 
