@@ -7,3 +7,4 @@ VALIDATION_REPORT.md
 target/
 dbt_packages/
 logs/
+transform/.user.yml
