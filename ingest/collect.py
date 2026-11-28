@@ -81,15 +81,28 @@ def save(df: pd.DataFrame, now: datetime) -> Path:
     return path
 
 
-def main() -> int:
+def snapshot_once() -> bool:
     now = datetime.now(timezone.utc)
     df = collect(now)
     if df.empty:
         print("No data returned from any station.", file=sys.stderr)
-        return 1
+        return False
     path = save(df, now)
     print(f"Saved {len(df)} rows from {df['Stationcode'].nunique()} stations to {path}")
-    return 0
+    return True
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Take one snapshot, or several spaced out: `collect.py 4 15` = 4 snapshots, 15 min apart."""
+    argv = sys.argv[1:] if argv is None else argv
+    count = int(argv[0]) if argv else 1
+    gap_min = float(argv[1]) if len(argv) > 1 else 15
+    saved = 0
+    for i in range(count):
+        if i:
+            time.sleep(gap_min * 60)
+        saved += snapshot_once()
+    return 0 if saved else 1
 
 
 if __name__ == "__main__":
