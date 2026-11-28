@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: fct_train_delays
+    description: One row per train per station per day, with delay and time-of-day flags.
+    columns:
+      - name: delay_min
+        description: Minutes late, with early trains counted as 0.
+        tests: [not_null]
+      - name: sched_hour
+        tests: [not_null]
+      - name: train_type
+        tests: [not_null]
+
+  - name: agg_station_punctuality
+    description: Share of trains on time (within 5 and 10 minutes) by station and train type.
+    columns:
+      - name: trains
+        tests: [not_null]
