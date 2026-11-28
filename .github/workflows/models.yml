@@ -1,0 +1,32 @@
+name: SQL models
+
+# Builds and tests every dbt model against all collected data, once a day
+# and whenever the SQL changes.
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  push:
+    paths:
+      - "transform/**"
+      - "requirements-models.txt"
+  workflow_dispatch:
+
+jobs:
+  dbt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: transform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r ../requirements-models.txt
+      - name: Build and test models
+        run: dbt build --profiles-dir .
+      - name: Show station punctuality
+        run: |
+          python -c "import duckdb; print(duckdb.connect('irish_rail.duckdb').sql('select * from agg_station_punctuality'))"
