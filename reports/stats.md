@@ -1,22 +1,22 @@
 # Statistical tests
 
-Based on 152 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
+Based on 364 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
 
 ## Are DART trains more punctual than other trains?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| DART | 41 | 1.12 | 0.66 to 1.63 | 100.0% |
-| Other trains | 111 | 5.30 | 4.05 to 6.71 | 66.7% |
+| DART | 139 | 5.94 | 4.91 to 6.99 | 59.7% |
+| Other trains | 225 | 4.71 | 3.94 to 5.55 | 67.1% |
 
-**Result:** Other trains trains are later, a medium effect (r = 0.44, p = 2.11e-05).
+**Result:** DART trains are later, a small effect (r = -0.14, p = 0.0275).
 
 ## Is the weekday peak worse than other times?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Peak | 0 | n/a | n/a to n/a | n/a% |
-| Off-peak | 152 | 4.17 | 3.22 to 5.22 | 75.7% |
+| Peak | 1 | 0.00 | 0.00 to 0.00 | 100.0% |
+| Off-peak | 363 | 5.20 | 4.56 to 5.87 | 64.2% |
 
 **Result:** Not enough data yet (need 30 trains in each group).
 
@@ -24,7 +24,7 @@ Based on 152 train-station delays collected so far. Delay is minutes late, with 
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Weekend | 152 | 4.17 | 3.22 to 5.22 | 75.7% |
-| Weekday | 0 | n/a | n/a to n/a | n/a% |
+| Weekend | 206 | 4.11 | 3.31 to 4.99 | 74.3% |
+| Weekday | 158 | 6.58 | 5.61 to 7.60 | 51.3% |
 
-**Result:** Not enough data yet (need 30 trains in each group).
+**Result:** Weekday trains are later, a small effect (r = 0.25, p = 3.15e-05).
