@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-02T00:30:12+00:00,D841,DGHDA,01 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Arrived Rush and Lusk,35,7,01:03,01:05,00:56,00:58,To Dundalk,Train,S

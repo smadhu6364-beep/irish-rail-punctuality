@@ -1,0 +1,19 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-02T00:00:09+00:00,E951,CNLLY,01 Dec 2026,Greystones,Howth,22:52,00:19,En Route,Departed Tara Street,1,8,00:00,00:01,23:52,23:53,Northbound,DART,S
+2026-12-02T00:00:09+00:00,A623,CNLLY,01 Dec 2026,Wexford,Dublin Connolly,21:35,00:03,En Route,Arrived Dublin Pearse,7,4,00:07,00:00,00:03,00:00,Northbound,Train,D
+2026-12-02T00:00:09+00:00,E701,CNLLY,01 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Arrived Seapoint,27,2,00:27,00:00,00:25,00:00,Northbound,DART,D
+2026-12-02T00:00:09+00:00,P768,CNLLY,01 Dec 2026,Maynooth,Dublin Connolly,23:13,00:02,En Route,Departed Drumcondra,4,2,00:04,00:00,00:02,00:00,Southbound,Train,D
+2026-12-02T00:00:09+00:00,E703,CNLLY,01 Dec 2026,Malahide,Dublin Connolly,23:40,00:08,En Route,Arrived Clontarf Road,7,-1,00:07,00:00,00:08,00:00,Southbound,DART,D
+2026-12-02T00:00:09+00:00,E704,CNLLY,01 Dec 2026,Howth,Dublin Connolly,23:55,00:24,En Route,Arrived Sutton,25,1,00:25,00:00,00:24,00:00,Southbound,DART,D
+2026-12-02T00:00:09+00:00,E701,PERSE,01 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Arrived Seapoint,18,1,00:17,00:18,00:16,00:17,Northbound,DART,S
+2026-12-02T00:00:09+00:00,A623,TARA,01 Dec 2026,Wexford,Dublin Connolly,21:35,00:03,En Route,Arrived Dublin Pearse,3,3,00:02,00:03,23:59,00:00,Northbound,Train,S
+2026-12-02T00:00:09+00:00,E701,TARA,01 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Arrived Seapoint,20,0,00:19,00:20,00:19,00:20,Northbound,DART,S
+2026-12-02T00:00:09+00:00,E263,BRAY,01 Dec 2026,Howth,Bray,22:46,00:05,,Arrived Bray,3,-2,00:03,00:00,00:05,00:00,Southbound,DART,D
+2026-12-02T00:00:09+00:00,E134,BRAY,01 Dec 2026,Malahide,Greystones,23:05,00:35,En Route,Arrived Dun Laoghaire,24,2,00:23,00:24,00:21,00:22,Southbound,DART,S
+2026-12-02T00:00:09+00:00,E951,HOWTH,01 Dec 2026,Greystones,Howth,22:52,00:19,En Route,Departed Tara Street,27,8,00:27,00:00,00:19,00:00,Northbound,DART,D
+2026-12-02T00:00:09+00:00,E848,MHIDE,01 Dec 2026,Bray,Malahide,22:39,23:57,,Arrived Malahide,0,3,00:00,00:00,23:57,00:00,Northbound,DART,D
+2026-12-02T00:00:09+00:00,D841,MHIDE,01 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,,24,11,00:23,00:24,00:12,00:13,To Dundalk,Train,S
+2026-12-02T00:00:09+00:00,D940,MYNTH,01 Dec 2026,Grand Canal Dock,Maynooth,23:18,00:12,En Route,Arrived Leixlip (Confey),15,3,00:15,00:00,00:12,00:00,To Maynooth,Train,D
+2026-12-02T00:00:09+00:00,D839,DGHDA,01 Dec 2026,Grand Canal Dock,Dundalk,22:47,00:29,En Route,Departed Laytown,6,1,00:04,00:06,00:03,00:05,To Dundalk,Train,S
+2026-12-02T00:00:09+00:00,D841,DGHDA,01 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,,69,11,01:07,01:09,00:56,00:58,To Dundalk,Train,S
+2026-12-02T00:00:09+00:00,D226,KDARE,01 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,,Arrived Kildare,0,0,00:00,00:00,00:00,00:00,To Kildare,Train,D
