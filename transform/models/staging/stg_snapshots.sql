@@ -35,11 +35,15 @@ typed as (
         nullif(Schdepart,  '00:00')                          as sched_depart_hhmm,
         Origintime                                           as origin_hhmm,
         Direction                                            as direction,
+        -- The API mixes service names and rolling-stock codes
+        -- (DART, DART10, ICR, DMU, MK4, DD/90, Train). Group them so
+        -- every DART unit counts as DART and everything else as rail.
         case
-            when Traintype = 'DART' then 'DART'
-            when Traintype in ('Train', 'Intercity', 'Commuter') then Traintype
-            else coalesce(Traintype, 'Unknown')
+            when Traintype ilike 'DART%' then 'DART'
+            when Traintype is null then 'Unknown'
+            else 'Intercity & Commuter'
         end                                                  as train_type,
+        Traintype                                            as train_type_raw,
         Locationtype                                         as location_type,
         filename                                             as source_file
     from raw
