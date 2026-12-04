@@ -97,7 +97,7 @@ def run(df) -> list[Comparison]:
     peak = df["is_peak"].astype(bool).to_numpy()
     weekend = df["is_weekend"].astype(bool).to_numpy()
     return [
-        compare("Are DART trains more punctual than other trains?", "DART", d[dart], "Other trains", d[~dart]),
+        compare("Are DART trains more punctual than other trains?", "DART", d[dart], "Intercity & Commuter", d[~dart]),
         compare("Is the weekday peak worse than other times?", "Peak", d[peak], "Off-peak", d[~peak]),
         compare("Do weekends differ from weekdays?", "Weekend", d[weekend], "Weekday", d[~weekend]),
     ]
@@ -142,12 +142,36 @@ def to_markdown(results: list[Comparison], n_total: int) -> str:
     return "\n".join(lines)
 
 
+def coverage_note(db: Path = DB) -> str:
+    """Say which hours of the day the snapshots actually cover.
+
+    If some hours were never sampled, group differences can come from *when*
+    we looked rather than from the trains, so the report must say so.
+    """
+    con = duckdb.connect(str(db), read_only=True)
+    hours = {
+        int(h) for (h,) in con.sql(
+            "select distinct hour(snapshot_at at time zone 'Europe/Dublin') from stg_snapshots"
+        ).fetchall()
+    }
+    missing = sorted(set(range(6, 24)) - hours)
+    if not missing:
+        return "**Coverage:** snapshots cover every hour from 06:00 to 23:59 (Irish time)."
+    gaps = ", ".join(f"{h:02d}:00" for h in missing)
+    return (
+        f"**Coverage warning:** no snapshots yet in these hours (Irish time): {gaps}. "
+        "Until every hour is covered, differences between groups may reflect when "
+        "the data was sampled, not how the trains run."
+    )
+
+
 def main() -> None:
     df = load_delays()
     results = run(df)
     out = Path(__file__).resolve().parent.parent / "reports" / "stats.md"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(to_markdown(results, len(df)), encoding="utf-8")
+    md = to_markdown(results, len(df)).replace("\n\n## ", f"\n\n{coverage_note()}\n\n## ", 1)
+    out.write_text(md, encoding="utf-8")
     print(f"Wrote {out} from {len(df)} rows")
 
 
