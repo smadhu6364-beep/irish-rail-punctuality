@@ -43,7 +43,7 @@ def charts(con) -> list[str]:
     """).df()
 
     by_type = con.sql("""
-        select case when train_type = 'DART' then 'DART' else 'Other trains' end as type, delay_min
+        select case when train_type = 'DART' then 'DART' else 'Intercity & Commuter' end as type, delay_min
         from fct_train_delays
     """).df()
 
@@ -58,7 +58,7 @@ def charts(con) -> list[str]:
                 title="Average delay by hour of day"),
         px.box(by_type, x="type", y="delay_min", points="outliers",
                labels={"type": "", "delay_min": "Delay (min)"},
-               title="Delay spread: DART against other trains"),
+               title="Delay spread: DART against Intercity & Commuter"),
     ]
     html = []
     for i, fig in enumerate(figs):
