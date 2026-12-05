@@ -1,0 +1,7 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-05T02:28:10+00:00,B952,MYNTH,05 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,31,0,02:59,00:00,02:59,00:00,Northbound,Train,D
+2026-12-05T02:28:10+00:00,B952,MYNTH,04 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,Departed North Strand Junction,40,1449,03:08,00:00,02:59,00:00,Northbound,Train,D
+2026-12-05T02:28:10+00:00,B102,DGHDA,05 Dec 2026,Dublin Pearse,Dundalk,01:40,03:13,No Information,,20,0,02:47,02:48,02:47,02:48,Northbound,Train,S
+2026-12-05T02:28:10+00:00,B102,DGHDA,04 Dec 2026,Dublin Pearse,Dundalk,01:40,03:13,En Route,Departed Rush and Lusk,27,1447,02:54,02:55,02:47,02:48,Northbound,Train,S
+2026-12-05T02:28:10+00:00,B232,KDARE,04 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,En Route,Arrived Park West and Cherry Orchard,39,1440,03:07,00:00,03:07,00:00,To Kildare,Train,D
+2026-12-05T02:28:10+00:00,B232,KDARE,05 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,39,0,03:07,00:00,03:07,00:00,To Kildare,Train,D
