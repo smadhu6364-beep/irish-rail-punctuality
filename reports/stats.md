@@ -1,24 +1,24 @@
 # Statistical tests
 
-Based on 955 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
+Based on 1,528 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
 
-**Coverage warning:** no snapshots yet in these hours (Irish time): 06:00, 07:00, 08:00, 09:00, 10:00, 15:00, 16:00, 17:00, 18:00. Until every hour is covered, differences between groups may reflect when the data was sampled, not how the trains run.
+**Coverage warning:** no snapshots yet in these hours (Irish time): 09:00, 10:00, 16:00, 17:00, 18:00. Until every hour is covered, differences between groups may reflect when the data was sampled, not how the trains run.
 
 ## Are DART trains more punctual than other trains?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| DART | 509 | 7.73 | 7.14 to 8.35 | 45.8% |
-| Intercity & Commuter | 446 | 6.07 | 5.43 to 6.78 | 58.5% |
+| DART | 846 | 16.26 | 9.23 to 24.87 | 58.9% |
+| Intercity & Commuter | 682 | 22.23 | 11.60 to 34.96 | 65.0% |
 
-**Result:** DART trains are later, a small effect (r = -0.19, p = 3.84e-07).
+**Result:** Intercity & Commuter trains are later, a small effect (r = -0.14, p = 2.85e-06).
 
 ## Is the weekday peak worse than other times?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
 | Peak | 1 | 0.00 | 0.00 to 0.00 | 100.0% |
-| Off-peak | 954 | 6.96 | 6.51 to 7.43 | 51.7% |
+| Off-peak | 1527 | 18.94 | 12.40 to 26.47 | 61.6% |
 
 **Result:** Not enough data yet (need 30 trains in each group).
 
@@ -26,7 +26,7 @@ Based on 955 train-station delays collected so far. Delay is minutes late, with 
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Weekend | 206 | 4.11 | 3.33 to 4.99 | 74.3% |
-| Weekday | 749 | 7.74 | 7.24 to 8.26 | 45.5% |
+| Weekend | 620 | 3.36 | 2.99 to 3.80 | 81.9% |
+| Weekday | 908 | 29.55 | 18.59 to 41.97 | 47.7% |
 
-**Result:** Weekday trains are later, a medium effect (r = 0.35, p = 4.21e-15).
+**Result:** Weekday trains are later, a medium effect (r = 0.40, p = 7.55e-41).
