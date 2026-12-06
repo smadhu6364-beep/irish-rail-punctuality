@@ -1,0 +1,8 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-06T06:41:17+00:00,A700,HSTON,06 Dec 2026,Dublin Heuston,Galway,08:00,10:28,No Information,,79,0,00:00,08:00,00:00,08:00,To Galway,ICR,O
+2026-12-06T06:41:17+00:00,P740,MYNTH,06 Dec 2026,Maynooth,Dublin Connolly,08:07,08:52,No Information,,86,0,00:00,08:07,00:00,08:07,Southbound,ICR,O
+2026-12-06T06:41:17+00:00,P700,DGHDA,06 Dec 2026,Drogheda,Dublin Connolly,07:40,08:44,No Information,,59,0,00:00,07:40,00:00,07:40,Southbound,DMU,O
+2026-12-06T06:41:17+00:00,P200,KDARE,06 Dec 2026,Portlaoise,Dublin Heuston,07:40,08:52,No Information,,83,0,08:03,08:04,08:03,08:04,To Dublin Heuston,ICR,S
+2026-12-06T06:41:17+00:00,D501,CORK,06 Dec 2026,Cork,Cobh,08:00,08:26,No Information,,79,0,00:00,08:00,00:00,08:00,To Cobh,DMU,O
+2026-12-06T06:41:17+00:00,A701,GALWY,06 Dec 2026,Galway,Dublin Heuston,08:00,10:39,No Information,,79,0,00:00,08:00,00:00,08:00,To Dublin Heuston,ICR,O
+2026-12-06T06:41:17+00:00,A470,LMRCK,06 Dec 2026,Limerick,Ennis,06:50,07:29,No Information,,9,0,00:00,06:50,00:00,06:50,To Ennis,DMU,O
