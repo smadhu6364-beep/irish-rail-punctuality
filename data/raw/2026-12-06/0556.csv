@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-06T05:56:06+00:00,A470,LMRCK,06 Dec 2026,Limerick,Ennis,06:50,07:29,No Information,,54,0,00:00,06:50,00:00,06:50,To Ennis,DMU,O
