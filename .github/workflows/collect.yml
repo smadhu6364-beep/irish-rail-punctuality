@@ -46,5 +46,5 @@ jobs:
                 sleep 5
               done
             fi
-            [ "$i" -lt 22 ] && sleep 900
+            if [ "$i" -lt 22 ]; then sleep 900; fi
           done
