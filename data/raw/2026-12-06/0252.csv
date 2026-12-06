@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-06T02:52:31+00:00,B952,MYNTH,06 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,7,0,02:59,00:00,02:59,00:00,Northbound,ICR,D
+2026-12-06T02:52:31+00:00,B952,MYNTH,05 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,Arrived Pelletstown,11,1444,03:03,00:00,02:59,00:00,Northbound,Train,D
+2026-12-06T02:52:31+00:00,B232,KDARE,05 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,En Route,Arrived Clondalkin,15,1440,03:07,00:00,03:07,00:00,To Kildare,Train,D
+2026-12-06T02:52:31+00:00,B232,KDARE,06 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,15,0,03:07,00:00,03:07,00:00,To Kildare,ICR,D
