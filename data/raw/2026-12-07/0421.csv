@@ -1,0 +1,11 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-07T04:21:54+00:00,D900,CNLLY,07 Dec 2026,Dublin Connolly,Maynooth,05:20,06:07,No Information,,59,0,00:00,05:20,00:00,05:20,Northbound,Train,O
+2026-12-07T04:21:54+00:00,A100,CNLLY,07 Dec 2026,Dublin Connolly,Belfast,05:50,07:58,No Information,,89,0,00:00,05:50,00:00,05:50,Northbound,Train,O
+2026-12-07T04:21:54+00:00,A700,HSTON,07 Dec 2026,Dublin Heuston,Galway,05:45,08:36,No Information,,84,0,00:00,05:45,00:00,05:45,To Galway,Train,O
+2026-12-07T04:21:54+00:00,E800,BRAY,07 Dec 2026,Bray,Malahide,05:32,06:56,No Information,,71,0,00:00,05:32,00:00,05:32,Northbound,DART,O
+2026-12-07T04:21:54+00:00,E901,BRAY,07 Dec 2026,Greystones,Howth,05:39,07:07,No Information,,89,0,05:49,05:50,05:49,05:50,Northbound,DART,S
+2026-12-07T04:21:54+00:00,D501,CORK,07 Dec 2026,Cork,Cobh,05:30,05:56,No Information,,69,0,00:00,05:30,00:00,05:30,To Cobh,Train,O
+2026-12-07T04:21:54+00:00,A203,CORK,07 Dec 2026,Cork,Dublin Heuston,05:40,08:20,No Information,,79,0,00:00,05:40,00:00,05:40,To Dublin Heuston,Train,O
+2026-12-07T04:21:54+00:00,D550,CORK,07 Dec 2026,Cork,Midleton,05:45,06:08,No Information,,84,0,00:00,05:45,00:00,05:45,To Midleton,Train,O
+2026-12-07T04:21:54+00:00,A703,GALWY,07 Dec 2026,Galway,Dublin Heuston,05:25,07:59,No Information,,64,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
+2026-12-07T04:21:54+00:00,A401,LMRCK,07 Dec 2026,Limerick,Dublin Heuston,05:25,07:51,No Information,,64,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
