@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-07T03:51:48+00:00,D900,CNLLY,07 Dec 2026,Dublin Connolly,Maynooth,05:20,06:07,No Information,,89,0,00:00,05:20,00:00,05:20,Northbound,Train,O
