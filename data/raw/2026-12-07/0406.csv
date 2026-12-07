@@ -1,0 +1,6 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-07T04:06:51+00:00,D900,CNLLY,07 Dec 2026,Dublin Connolly,Maynooth,05:20,06:07,No Information,,74,0,00:00,05:20,00:00,05:20,Northbound,Train,O
+2026-12-07T04:06:51+00:00,E800,BRAY,07 Dec 2026,Bray,Malahide,05:32,06:56,No Information,,86,0,00:00,05:32,00:00,05:32,Northbound,DART,O
+2026-12-07T04:06:51+00:00,D501,CORK,07 Dec 2026,Cork,Cobh,05:30,05:56,No Information,,84,0,00:00,05:30,00:00,05:30,To Cobh,Train,O
+2026-12-07T04:06:51+00:00,A703,GALWY,07 Dec 2026,Galway,Dublin Heuston,05:25,07:59,No Information,,79,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
+2026-12-07T04:06:51+00:00,A401,LMRCK,07 Dec 2026,Limerick,Dublin Heuston,05:25,07:51,No Information,,79,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
