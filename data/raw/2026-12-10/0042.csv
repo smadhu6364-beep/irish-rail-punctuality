@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-10T00:42:06+00:00,E701,CNLLY,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Booterstown,20,37,01:02,00:00,00:25,00:00,Northbound,DART,D
+2026-12-10T00:42:06+00:00,E701,PERSE,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Booterstown,13,38,00:54,00:55,00:16,00:17,Northbound,DART,S
+2026-12-10T00:42:06+00:00,E701,TARA,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Booterstown,15,37,00:56,00:57,00:19,00:20,Northbound,DART,S
+2026-12-10T00:42:06+00:00,D841,DGHDA,09 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Arrived Gormanston,15,-1,00:55,00:57,00:56,00:58,To Dundalk,Train,S
