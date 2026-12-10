@@ -1,0 +1,7 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-10T00:27:01+00:00,E701,CNLLY,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Glenageary,34,36,01:01,00:00,00:25,00:00,Northbound,DART,D
+2026-12-10T00:27:01+00:00,E701,PERSE,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Glenageary,27,37,00:53,00:54,00:16,00:17,Northbound,DART,S
+2026-12-10T00:27:01+00:00,E701,TARA,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Glenageary,29,36,00:55,00:56,00:19,00:20,Northbound,DART,S
+2026-12-10T00:27:01+00:00,E134,BRAY,09 Dec 2026,Malahide,Greystones,23:05,00:35,En Route,Arrived Bray,0,5,00:29,00:27,00:21,00:22,Southbound,DART,S
+2026-12-10T00:27:01+00:00,E701,DLERY,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Glenageary,3,36,00:30,00:30,23:53,23:54,Northbound,DART,S
+2026-12-10T00:27:01+00:00,D841,DGHDA,09 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Departed Rush and Lusk,33,2,00:58,01:00,00:56,00:58,To Dundalk,Train,S
