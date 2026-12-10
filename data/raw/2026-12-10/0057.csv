@@ -1,0 +1,3 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-10T00:57:10+00:00,E701,CNLLY,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,,Arrived Dublin Connolly,2,34,00:59,00:00,00:25,00:00,Northbound,DART,D
+2026-12-10T00:57:10+00:00,D841,DGHDA,09 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Arrived Drogheda,0,-1,00:58,00:57,00:56,00:58,To Dundalk,Train,S
