@@ -1,0 +1,13 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-10T00:11:57+00:00,E701,CNLLY,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Woodbrook,49,35,01:00,00:00,00:25,00:00,Northbound,DART,D
+2026-12-10T00:11:57+00:00,E704,CNLLY,09 Dec 2026,Howth,Dublin Connolly,23:55,00:24,En Route,Arrived Raheny,16,3,00:27,00:00,00:24,00:00,Southbound,DART,D
+2026-12-10T00:11:57+00:00,E701,PERSE,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Woodbrook,41,35,00:51,00:52,00:16,00:17,Northbound,DART,S
+2026-12-10T00:11:57+00:00,E701,TARA,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Woodbrook,44,35,00:54,00:55,00:19,00:20,Northbound,DART,S
+2026-12-10T00:11:57+00:00,E262,BRAY,09 Dec 2026,Howth,Bray,22:19,23:38,En Route,Departed Shankill,9,42,00:20,00:00,23:38,00:00,Southbound,DART,D
+2026-12-10T00:11:57+00:00,E263,BRAY,09 Dec 2026,Howth,Bray,22:46,00:05,En Route,Departed Killiney,13,19,00:24,00:00,00:05,00:00,Southbound,DART,D
+2026-12-10T00:11:57+00:00,E134,BRAY,09 Dec 2026,Malahide,Greystones,23:05,00:35,En Route,Arrived Dalkey,18,7,00:28,00:29,00:21,00:22,Southbound,DART,S
+2026-12-10T00:11:57+00:00,E701,DLERY,09 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Woodbrook,18,35,00:28,00:29,23:53,23:54,Northbound,DART,S
+2026-12-10T00:11:57+00:00,E951,HOWTH,09 Dec 2026,Greystones,Howth,22:52,00:19,En Route,Departed Howth Junction,11,3,00:22,00:00,00:19,00:00,Northbound,DART,D
+2026-12-10T00:11:57+00:00,D841,MHIDE,09 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Departed Portmarnock,4,2,00:14,00:15,00:12,00:13,To Dundalk,Train,S
+2026-12-10T00:11:57+00:00,D940,MYNTH,09 Dec 2026,Grand Canal Dock,Maynooth,23:18,00:12,En Route,Arrived Leixlip (Louisa Bridge),9,8,00:20,00:00,00:12,00:00,To Maynooth,Train,D
+2026-12-10T00:11:57+00:00,D841,DGHDA,09 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Departed Portmarnock,49,2,00:58,01:00,00:56,00:58,To Dundalk,Train,S
