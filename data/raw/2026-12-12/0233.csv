@@ -1,0 +1,7 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-12T02:33:25+00:00,B952,MYNTH,12 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,26,0,02:59,00:00,02:59,00:00,Northbound,Train,D
+2026-12-12T02:33:25+00:00,B952,MYNTH,11 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,Arrived Broombridge,31,1445,03:04,00:00,02:59,00:00,Northbound,Train,D
+2026-12-12T02:33:25+00:00,B102,DGHDA,12 Dec 2026,Dublin Pearse,Dundalk,01:40,03:13,No Information,,15,0,02:47,02:48,02:47,02:48,Northbound,Train,S
+2026-12-12T02:33:25+00:00,B102,DGHDA,11 Dec 2026,Dublin Pearse,Dundalk,01:40,03:13,En Route,Arrived Skerries,18,1443,02:50,02:51,02:47,02:48,Northbound,Train,S
+2026-12-12T02:33:25+00:00,B232,KDARE,11 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,En Route,Departed Clondalkin,34,1440,03:07,00:00,03:07,00:00,To Kildare,Train,D
+2026-12-12T02:33:25+00:00,B232,KDARE,12 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,34,0,03:07,00:00,03:07,00:00,To Kildare,Train,D
