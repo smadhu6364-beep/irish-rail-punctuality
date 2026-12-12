@@ -1,0 +1,4 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-12T04:18:42+00:00,A203,CORK,12 Dec 2026,Cork,Dublin Heuston,05:40,08:20,No Information,,82,0,00:00,05:40,00:00,05:40,To Dublin Heuston,Train,O
+2026-12-12T04:18:42+00:00,D550,CORK,12 Dec 2026,Cork,Midleton,05:45,06:08,No Information,,87,0,00:00,05:45,00:00,05:45,To Midleton,Train,O
+2026-12-12T04:18:42+00:00,A401,LMRCK,12 Dec 2026,Limerick,Dublin Heuston,05:25,07:51,No Information,,67,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
