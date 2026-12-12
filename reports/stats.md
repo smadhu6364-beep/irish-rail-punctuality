@@ -1,6 +1,6 @@
 # Statistical tests
 
-Based on 6,267 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
+Based on 6,721 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
 
 **Coverage:** snapshots cover every hour from 06:00 to 23:59 (Irish time).
 
@@ -8,25 +8,25 @@ Based on 6,267 train-station delays collected so far. Delay is minutes late, wit
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| DART | 3419 | 13.60 | 10.44 to 17.39 | 58.4% |
-| Intercity & Commuter | 2848 | 12.58 | 9.01 to 16.64 | 67.2% |
+| DART | 3674 | 16.08 | 12.19 to 20.14 | 58.8% |
+| Intercity & Commuter | 3047 | 16.26 | 11.93 to 20.86 | 67.7% |
 
-**Result:** DART trains are later, a small effect (r = -0.18, p = 8.52e-34).
+**Result:** Intercity & Commuter trains are later, a small effect (r = -0.17, p = 5.44e-35).
 
 ## Is the weekday peak worse than other times?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Peak | 1850 | 4.89 | 4.68 to 5.12 | 65.6% |
-| Off-peak | 4417 | 16.59 | 13.06 to 20.45 | 61.1% |
+| Peak | 1850 | 4.89 | 4.68 to 5.11 | 65.6% |
+| Off-peak | 4871 | 20.44 | 16.54 to 24.57 | 61.8% |
 
-**Result:** Off-peak trains are later, a small effect (r = 0.03, p = 0.0348).
+**Result:** No clear difference (p >= 0.05).
 
 ## Do weekends differ from weekdays?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Weekend | 1404 | 23.21 | 14.90 to 32.46 | 76.4% |
-| Weekday | 4863 | 10.23 | 8.14 to 12.55 | 58.4% |
+| Weekend | 1836 | 18.71 | 12.42 to 25.70 | 75.1% |
+| Weekday | 4885 | 15.20 | 12.20 to 18.43 | 58.3% |
 
-**Result:** Weekend trains are later, a small effect (r = 0.24, p = 7.23e-44).
+**Result:** Weekend trains are later, a small effect (r = 0.23, p = 2.22e-48).
