@@ -1,0 +1,40 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-12T00:02:54+00:00,E962,CNLLY,11 Dec 2026,Dublin Pearse,Howth,00:30,01:00,En Route,Departed Dublin Connolly,1,1408,00:34,00:03,00:34,00:35,Northbound,DART,S
+2026-12-12T00:02:54+00:00,A623,CNLLY,11 Dec 2026,Wexford,Dublin Connolly,21:35,00:03,En Route,Arrived Tara Street,5,4,00:07,00:00,00:03,00:00,Northbound,Train,D
+2026-12-12T00:02:54+00:00,E701,CNLLY,11 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Arrived Seapoint,27,4,00:29,00:00,00:25,00:00,Northbound,DART,D
+2026-12-12T00:02:54+00:00,B950,CNLLY,12 Dec 2026,Dublin Pearse,Maynooth,00:27,01:14,No Information,,30,0,00:31,00:32,00:31,00:32,Northbound,Train,S
+2026-12-12T00:02:54+00:00,E962,CNLLY,12 Dec 2026,Dublin Pearse,Howth,00:30,01:01,No Information,,33,0,00:34,00:35,00:34,00:35,Northbound,DART,S
+2026-12-12T00:02:54+00:00,B100,CNLLY,12 Dec 2026,Dublin Pearse,Dundalk,00:40,02:14,No Information,,44,0,00:45,00:46,00:45,00:46,Northbound,Train,S
+2026-12-12T00:02:54+00:00,E703,CNLLY,11 Dec 2026,Malahide,Dublin Connolly,23:40,00:08,En Route,Departed Clontarf Road,4,-2,00:06,00:00,00:08,00:00,Southbound,DART,D
+2026-12-12T00:02:54+00:00,P768,CNLLY,11 Dec 2026,Maynooth,Dublin Connolly,23:13,00:02,En Route,Departed Drumcondra,5,5,00:07,00:00,00:02,00:00,Southbound,Train,D
+2026-12-12T00:02:54+00:00,E704,CNLLY,11 Dec 2026,Howth,Dublin Connolly,23:55,00:24,En Route,Departed Sutton,25,3,00:27,00:00,00:24,00:00,Southbound,DART,D
+2026-12-12T00:02:54+00:00,E162,CNLLY,12 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,No Information,,33,0,00:00,00:35,00:00,00:35,Southbound,DART,O
+2026-12-12T00:02:54+00:00,B230,CNLLY,11 Dec 2026,Dublin Pearse,Kildare,23:55,01:04,En Route,Departed Tara Street,2,3,00:03,00:04,00:00,00:01,To Kildare,Train,S
+2026-12-12T00:02:54+00:00,E701,PERSE,11 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Arrived Seapoint,19,4,00:20,00:21,00:16,00:17,Northbound,DART,S
+2026-12-12T00:02:54+00:00,B950,PERSE,12 Dec 2026,Dublin Pearse,Maynooth,00:27,01:14,No Information,,25,0,00:00,00:27,00:00,00:27,Northbound,Train,O
+2026-12-12T00:02:54+00:00,E962,PERSE,12 Dec 2026,Dublin Pearse,Howth,00:30,01:01,No Information,,28,0,00:00,00:30,00:00,00:30,Northbound,DART,O
+2026-12-12T00:02:54+00:00,B100,PERSE,12 Dec 2026,Dublin Pearse,Dundalk,00:40,02:14,No Information,,38,0,00:00,00:40,00:00,00:40,Northbound,Train,O
+2026-12-12T00:02:54+00:00,E963,PERSE,12 Dec 2026,Dublin Pearse,Howth,01:30,02:01,No Information,,88,0,00:00,01:30,00:00,01:30,Northbound,DART,O
+2026-12-12T00:02:54+00:00,E162,PERSE,12 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,No Information,,38,0,00:39,00:40,00:39,00:40,Southbound,DART,S
+2026-12-12T00:02:54+00:00,A623,TARA,11 Dec 2026,Wexford,Dublin Connolly,21:35,00:03,En Route,Arrived Tara Street,1,3,00:03,00:03,23:59,00:00,Northbound,Train,S
+2026-12-12T00:02:54+00:00,E701,TARA,11 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Arrived Seapoint,21,3,00:22,00:23,00:19,00:20,Northbound,DART,S
+2026-12-12T00:02:54+00:00,B950,TARA,12 Dec 2026,Dublin Pearse,Maynooth,00:27,01:14,No Information,,27,0,00:28,00:29,00:28,00:29,Northbound,Train,S
+2026-12-12T00:02:54+00:00,E962,TARA,12 Dec 2026,Dublin Pearse,Howth,00:30,01:01,No Information,,30,0,00:31,00:32,00:31,00:32,Northbound,DART,S
+2026-12-12T00:02:54+00:00,B100,TARA,12 Dec 2026,Dublin Pearse,Dundalk,00:40,02:14,No Information,,40,0,00:41,00:42,00:41,00:42,Northbound,Train,S
+2026-12-12T00:02:54+00:00,E963,TARA,12 Dec 2026,Dublin Pearse,Howth,01:30,02:01,No Information,,90,0,01:31,01:32,01:31,01:32,Northbound,DART,S
+2026-12-12T00:02:54+00:00,E162,TARA,12 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,No Information,,36,0,00:37,00:38,00:37,00:38,Southbound,DART,S
+2026-12-12T00:02:54+00:00,E263,BRAY,11 Dec 2026,Howth,Bray,22:46,00:05,En Route,Departed Killiney,13,10,00:15,00:00,00:05,00:00,Southbound,DART,D
+2026-12-12T00:02:54+00:00,E134,BRAY,11 Dec 2026,Malahide,Greystones,23:05,00:35,En Route,Departed Sandycove,22,2,00:23,00:24,00:21,00:22,Southbound,DART,S
+2026-12-12T00:02:54+00:00,E162,BRAY,12 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,No Information,,77,0,01:18,01:19,01:18,01:19,Southbound,DART,S
+2026-12-12T00:02:54+00:00,E162,DLERY,12 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,No Information,,57,0,00:58,00:59,00:58,00:59,Southbound,DART,S
+2026-12-12T00:02:54+00:00,E951,HOWTH,11 Dec 2026,Greystones,Howth,22:52,00:19,En Route,,24,7,00:26,00:00,00:19,00:00,Northbound,DART,D
+2026-12-12T00:02:54+00:00,E962,HOWTH,11 Dec 2026,Dublin Pearse,Howth,00:30,01:00,En Route,Departed Dublin Connolly,24,1406,00:26,00:00,01:00,00:00,Northbound,DART,D
+2026-12-12T00:02:54+00:00,E962,HOWTH,12 Dec 2026,Dublin Pearse,Howth,00:30,01:01,No Information,,59,0,01:01,00:00,01:01,00:00,Northbound,DART,D
+2026-12-12T00:02:54+00:00,B100,MHIDE,12 Dec 2026,Dublin Pearse,Dundalk,00:40,02:14,No Information,,68,0,01:10,01:10,01:10,01:10,Northbound,Train,S
+2026-12-12T00:02:54+00:00,D841,MHIDE,11 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Arrived Killester,19,8,00:20,00:21,00:12,00:13,To Dundalk,Train,S
+2026-12-12T00:02:54+00:00,B950,MYNTH,12 Dec 2026,Dublin Pearse,Maynooth,00:27,01:14,No Information,,72,0,01:14,00:00,01:14,00:00,Northbound,Train,D
+2026-12-12T00:02:54+00:00,D940,MYNTH,11 Dec 2026,Grand Canal Dock,Maynooth,23:18,00:12,En Route,Departed Castleknock,25,15,00:27,00:00,00:12,00:00,To Maynooth,Train,D
+2026-12-12T00:02:54+00:00,D839,DGHDA,11 Dec 2026,Grand Canal Dock,Dundalk,22:47,00:29,En Route,Arrived Balbriggan,22,19,00:22,00:24,00:03,00:05,To Dundalk,Train,S
+2026-12-12T00:02:54+00:00,D841,DGHDA,11 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:22,En Route,Arrived Killester,64,8,01:04,01:06,00:56,00:58,To Dundalk,Train,S
+2026-12-12T00:02:54+00:00,D226,KDARE,11 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,,Arrived Kildare,2,4,00:04,00:00,00:00,00:00,To Kildare,Train,D
+2026-12-12T00:02:54+00:00,B230,KDARE,11 Dec 2026,Dublin Pearse,Kildare,23:55,01:04,En Route,Departed Tara Street,64,2,01:06,00:00,01:04,00:00,To Kildare,Train,D
