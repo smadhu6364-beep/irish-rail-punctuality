@@ -1,6 +1,6 @@
 # Statistical tests
 
-Based on 9,874 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
+Based on 10,910 train-station delays collected so far. Delay is minutes late, with early trains counted as 0. Intervals are 95% bootstrap confidence intervals for the mean.
 
 **Coverage:** snapshots cover every hour from 06:00 to 23:59 (Irish time).
 
@@ -8,17 +8,17 @@ Based on 9,874 train-station delays collected so far. Delay is minutes late, wit
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| DART | 5401 | 12.53 | 10.02 to 15.28 | 61.1% |
-| Intercity & Commuter | 4473 | 12.52 | 9.59 to 15.74 | 67.8% |
+| DART | 5975 | 11.84 | 9.61 to 14.35 | 60.5% |
+| Intercity & Commuter | 4935 | 12.19 | 9.49 to 14.98 | 66.4% |
 
-**Result:** DART trains are later, a small effect (r = -0.15, p = 3.97e-39).
+**Result:** Intercity & Commuter trains are later, a small effect (r = -0.13, p = 1.14e-33).
 
 ## Is the weekday peak worse than other times?
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Peak | 3291 | 4.87 | 4.71 to 5.03 | 65.0% |
-| Off-peak | 6583 | 16.36 | 13.45 to 19.47 | 63.7% |
+| Peak | 3616 | 5.34 | 5.14 to 5.56 | 62.6% |
+| Off-peak | 7294 | 15.29 | 12.69 to 18.16 | 63.5% |
 
 **Result:** No clear difference (p >= 0.05).
 
@@ -26,7 +26,7 @@ Based on 9,874 train-station delays collected so far. Delay is minutes late, wit
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Weekend | 1836 | 18.71 | 12.47 to 25.73 | 75.1% |
-| Weekday | 8038 | 11.12 | 9.24 to 13.16 | 61.6% |
+| Weekend | 1836 | 18.71 | 12.38 to 25.69 | 75.1% |
+| Weekday | 9074 | 10.63 | 8.96 to 12.39 | 60.8% |
 
-**Result:** Weekend trains are later, a small effect (r = 0.19, p = 4.32e-38).
+**Result:** Weekend trains are later, a small effect (r = 0.20, p = 2.06e-42).
