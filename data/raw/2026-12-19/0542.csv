@@ -1,0 +1,55 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-19T05:42:39+00:00,A100,CNLLY,19 Dec 2026,Dublin Connolly,Belfast,05:50,07:58,No Information,,8,0,00:00,05:50,00:00,05:50,Northbound,Train,O
+2026-12-19T05:42:39+00:00,D900,CNLLY,19 Dec 2026,Dublin Connolly,Maynooth,05:58,06:41,No Information,,16,0,00:00,05:58,00:00,05:58,Northbound,Train,O
+2026-12-19T05:42:39+00:00,E800,CNLLY,19 Dec 2026,Dublin Pearse,Malahide,06:16,06:49,No Information,,40,0,06:21,06:22,06:21,06:22,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E900,CNLLY,19 Dec 2026,Dublin Connolly,Howth,06:40,07:06,No Information,,58,0,00:00,06:40,00:00,06:40,Northbound,DART,O
+2026-12-19T05:42:39+00:00,A102,CNLLY,19 Dec 2026,Dublin Connolly,Belfast,06:50,08:58,No Information,,68,0,00:00,06:50,00:00,06:50,Northbound,Train,O
+2026-12-19T05:42:39+00:00,D902,CNLLY,19 Dec 2026,Dublin Connolly,Maynooth,06:58,07:41,No Information,,76,0,00:00,06:58,00:00,06:58,Northbound,Train,O
+2026-12-19T05:42:39+00:00,E801,CNLLY,19 Dec 2026,Bray,Malahide,06:12,07:27,No Information,,78,0,06:59,07:00,06:59,07:00,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E200,CNLLY,19 Dec 2026,Dublin Connolly,Bray,06:56,07:45,No Information,,74,0,00:00,06:56,00:00,06:56,Southbound,DART,O
+2026-12-19T05:42:39+00:00,E100,CNLLY,19 Dec 2026,Howth,Greystones,06:46,08:14,No Information,,90,0,07:11,07:12,07:11,07:12,Southbound,DART,S
+2026-12-19T05:42:39+00:00,E800,PERSE,19 Dec 2026,Dublin Pearse,Malahide,06:16,06:49,No Information,,34,0,00:00,06:16,00:00,06:16,Northbound,DART,O
+2026-12-19T05:42:39+00:00,E801,PERSE,19 Dec 2026,Bray,Malahide,06:12,07:27,No Information,,72,0,06:53,06:54,06:53,06:54,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E200,PERSE,19 Dec 2026,Dublin Connolly,Bray,06:56,07:45,No Information,,79,0,07:00,07:01,07:00,07:01,Southbound,DART,S
+2026-12-19T05:42:39+00:00,E800,TARA,19 Dec 2026,Dublin Pearse,Malahide,06:16,06:49,No Information,,36,0,06:17,06:18,06:17,06:18,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E801,TARA,19 Dec 2026,Bray,Malahide,06:12,07:27,No Information,,74,0,06:55,06:56,06:55,06:56,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E200,TARA,19 Dec 2026,Dublin Connolly,Bray,06:56,07:45,No Information,,77,0,06:58,06:59,06:58,06:59,Southbound,DART,S
+2026-12-19T05:42:39+00:00,A202,HSTON,19 Dec 2026,Dublin Heuston,Cork,07:00,09:35,No Information,,78,0,00:00,07:00,00:00,07:00,To Cork,Train,O
+2026-12-19T05:42:39+00:00,P200,HSTON,19 Dec 2026,Portlaoise,Dublin Heuston,05:30,06:42,En Route,Arrived Monasterevin,62,2,06:44,00:00,06:42,00:00,To Dublin Heuston,Train,D
+2026-12-19T05:42:39+00:00,D200,HSTON,19 Dec 2026,Dublin Heuston,Portlaoise,06:20,07:27,No Information,,38,0,00:00,06:20,00:00,06:20,To Portlaoise,Train,O
+2026-12-19T05:42:39+00:00,E801,BRAY,19 Dec 2026,Bray,Malahide,06:12,07:27,No Information,,30,0,00:00,06:12,00:00,06:12,Northbound,DART,O
+2026-12-19T05:42:39+00:00,E802,BRAY,19 Dec 2026,Greystones,Malahide,06:31,07:57,No Information,,60,0,06:41,06:42,06:41,06:42,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E901,BRAY,19 Dec 2026,Bray,Howth,06:57,08:11,No Information,,75,0,00:00,06:57,00:00,06:57,Northbound,DART,O
+2026-12-19T05:42:39+00:00,E803,BRAY,19 Dec 2026,Bray,Malahide,07:12,08:27,No Information,,90,0,00:00,07:12,00:00,07:12,Northbound,DART,O
+2026-12-19T05:42:39+00:00,E801,DLERY,19 Dec 2026,Bray,Malahide,06:12,07:27,No Information,,50,0,06:32,06:32,06:32,06:32,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E802,DLERY,19 Dec 2026,Greystones,Malahide,06:31,07:57,No Information,,80,0,07:02,07:02,07:02,07:02,Northbound,DART,S
+2026-12-19T05:42:39+00:00,E900,HOWTH,19 Dec 2026,Dublin Connolly,Howth,06:40,07:06,No Information,,84,0,07:06,00:00,07:06,00:00,Northbound,DART,D
+2026-12-19T05:42:39+00:00,E100,HOWTH,19 Dec 2026,Howth,Greystones,06:46,08:14,No Information,,64,0,00:00,06:46,00:00,06:46,Southbound,DART,O
+2026-12-19T05:42:39+00:00,E800,MHIDE,19 Dec 2026,Dublin Pearse,Malahide,06:16,06:49,No Information,,67,0,06:49,00:00,06:49,00:00,Northbound,DART,D
+2026-12-19T05:42:39+00:00,P701,MHIDE,19 Dec 2026,Drogheda,Dublin Connolly,06:20,07:22,No Information,,77,0,06:58,06:59,06:58,06:59,Southbound,Train,S
+2026-12-19T05:42:39+00:00,E201,MHIDE,19 Dec 2026,Malahide,Bray,07:03,08:20,No Information,,81,0,00:00,07:03,00:00,07:03,Southbound,DART,O
+2026-12-19T05:42:39+00:00,D900,MYNTH,19 Dec 2026,Dublin Connolly,Maynooth,05:58,06:41,No Information,,59,0,06:41,00:00,06:41,00:00,Northbound,Train,D
+2026-12-19T05:42:39+00:00,P740,MYNTH,19 Dec 2026,Maynooth,Dublin Connolly,06:50,07:34,No Information,,68,0,00:00,06:50,00:00,06:50,Southbound,Train,O
+2026-12-19T05:42:39+00:00,A100,DGHDA,19 Dec 2026,Dublin Connolly,Belfast,05:50,07:58,No Information,,47,0,06:27,06:29,06:27,06:29,Northbound,Train,S
+2026-12-19T05:42:39+00:00,P701,DGHDA,19 Dec 2026,Drogheda,Dublin Connolly,06:20,07:22,No Information,,38,0,00:00,06:20,00:00,06:20,Southbound,Train,O
+2026-12-19T05:42:39+00:00,P703,DGHDA,19 Dec 2026,Dundalk,Dublin Connolly,06:40,08:04,No Information,,83,0,07:04,07:05,07:04,07:05,Southbound,Train,S
+2026-12-19T05:42:39+00:00,P200,KDARE,19 Dec 2026,Portlaoise,Dublin Heuston,05:30,06:42,En Route,Arrived Monasterevin,10,-2,05:51,05:52,05:53,05:54,To Dublin Heuston,Train,S
+2026-12-19T05:42:39+00:00,P201,KDARE,19 Dec 2026,Kildare,Dublin Heuston,06:30,07:18,No Information,,48,0,00:00,06:30,00:00,06:30,To Dublin Heuston,Train,O
+2026-12-19T05:42:39+00:00,P202,KDARE,19 Dec 2026,Portlaoise,Dublin Heuston,06:20,07:26,No Information,,62,0,06:43,06:44,06:43,06:44,To Dublin Heuston,Train,S
+2026-12-19T05:42:39+00:00,D200,KDARE,19 Dec 2026,Dublin Heuston,Portlaoise,06:20,07:27,No Information,,80,0,06:59,07:02,06:59,07:02,To Portlaoise,Train,S
+2026-12-19T05:42:39+00:00,D502,CORK,19 Dec 2026,Cork,Cobh,06:00,06:26,No Information,,18,0,00:00,06:00,00:00,06:00,To Cobh,Train,O
+2026-12-19T05:42:39+00:00,D504,CORK,19 Dec 2026,Cork,Cobh,07:00,07:26,No Information,,78,0,00:00,07:00,00:00,07:00,To Cobh,Train,O
+2026-12-19T05:42:39+00:00,P550,CORK,19 Dec 2026,Midleton,Cork,06:15,06:38,No Information,,56,0,06:38,00:00,06:38,00:00,To Cork,Train,D
+2026-12-19T05:42:39+00:00,P502,CORK,19 Dec 2026,Cobh,Cork,06:30,06:55,No Information,,73,0,06:55,00:00,06:55,00:00,To Cork,Train,D
+2026-12-19T05:42:39+00:00,P551,CORK,19 Dec 2026,Midleton,Cork,06:45,07:08,No Information,,86,0,07:08,00:00,07:08,00:00,To Cork,Train,D
+2026-12-19T05:42:39+00:00,A205,CORK,19 Dec 2026,Cork,Dublin Heuston,07:00,09:28,No Information,,78,0,00:00,07:00,00:00,07:00,To Dublin Heuston,Train,O
+2026-12-19T05:42:39+00:00,D550,CORK,19 Dec 2026,Cork,Midleton,05:45,06:08,No Information,,3,0,00:00,05:45,00:00,05:45,To Midleton,Train,O
+2026-12-19T05:42:39+00:00,D551,CORK,19 Dec 2026,Cork,Midleton,06:15,06:38,No Information,,33,0,00:00,06:15,00:00,06:15,To Midleton,Train,O
+2026-12-19T05:42:39+00:00,A300,CORK,19 Dec 2026,Cork,Tralee,06:25,08:26,No Information,,43,0,00:00,06:25,00:00,06:25,To Tralee,Train,O
+2026-12-19T05:42:39+00:00,A705,GALWY,19 Dec 2026,Galway,Dublin Heuston,06:25,08:47,No Information,,43,0,00:00,06:25,00:00,06:25,To Dublin Heuston,Train,O
+2026-12-19T05:42:39+00:00,A740,GALWY,19 Dec 2026,Athenry,Galway,06:50,07:08,No Information,,86,0,07:08,00:00,07:08,00:00,To Galway,Train,D
+2026-12-19T05:42:39+00:00,A481,GALWY,19 Dec 2026,Galway,Limerick,06:15,08:20,No Information,,33,0,00:00,06:15,00:00,06:15,To Limerick,Train,O
+2026-12-19T05:42:39+00:00,A461,LMRCK,19 Dec 2026,Limerick,Ballybrophy,07:00,08:46,No Information,,78,0,00:00,07:00,00:00,07:00,To Ballybrophy,Train,O
+2026-12-19T05:42:39+00:00,A403,LMRCK,19 Dec 2026,Limerick,Dublin Heuston,06:40,08:55,No Information,,58,0,00:00,06:40,00:00,06:40,To Dublin Heuston,Train,O
+2026-12-19T05:42:39+00:00,A780,LMRCK,19 Dec 2026,Limerick,Galway,05:55,08:09,No Information,,13,0,00:00,05:55,00:00,05:55,To Galway,Train,O
+2026-12-19T05:42:39+00:00,A421,LMRCK,19 Dec 2026,Limerick,Limerick Junction,06:10,06:38,No Information,,28,0,00:00,06:10,00:00,06:10,To Limerick Junction,Train,O
