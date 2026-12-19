@@ -1,0 +1,3 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-19T04:11:21+00:00,A201,CORK,19 Dec 2026,Cork,Dublin Heuston,05:40,08:20,No Information,,89,0,00:00,05:40,00:00,05:40,To Dublin Heuston,Train,O
+2026-12-19T04:11:21+00:00,A401,LMRCK,19 Dec 2026,Limerick,Dublin Heuston,05:25,07:54,No Information,,74,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
