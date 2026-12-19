@@ -1,0 +1,14 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-19T02:10:44+00:00,B952,CNLLY,18 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,Departed Dublin Pearse,5,1440,02:14,02:15,02:14,02:15,Northbound,Train,S
+2026-12-19T02:10:44+00:00,B952,CNLLY,19 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,5,0,02:14,02:15,02:14,02:15,Northbound,Train,S
+2026-12-19T02:10:44+00:00,B952,TARA,18 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,Departed Dublin Pearse,2,1440,02:11,02:12,02:11,02:12,Northbound,Train,S
+2026-12-19T02:10:44+00:00,B952,TARA,19 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,2,0,02:11,02:12,02:11,02:12,Northbound,Train,S
+2026-12-19T02:10:44+00:00,E163,BRAY,19 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,No Information,,10,0,02:19,02:20,02:19,02:20,Southbound,DART,S
+2026-12-19T02:10:44+00:00,E163,BRAY,18 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,En Route,Departed Dalkey,13,1443,02:22,02:23,02:19,02:20,Southbound,DART,S
+2026-12-19T02:10:44+00:00,B102,MHIDE,18 Dec 2026,Dublin Pearse,Dundalk,01:40,03:14,En Route,Arrived Portmarnock,3,1443,02:12,02:13,02:10,02:10,Northbound,Train,S
+2026-12-19T02:10:44+00:00,B952,MYNTH,18 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,Departed Dublin Pearse,49,1440,02:59,00:00,02:59,00:00,Northbound,Train,D
+2026-12-19T02:10:44+00:00,B952,MYNTH,19 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,49,0,02:59,00:00,02:59,00:00,Northbound,Train,D
+2026-12-19T02:10:44+00:00,B102,DGHDA,19 Dec 2026,Dublin Pearse,Dundalk,01:40,03:13,No Information,,38,0,02:47,02:48,02:47,02:48,Northbound,Train,S
+2026-12-19T02:10:44+00:00,B102,DGHDA,18 Dec 2026,Dublin Pearse,Dundalk,01:40,03:14,En Route,Arrived Portmarnock,41,1442,02:50,02:51,02:48,02:49,Northbound,Train,S
+2026-12-19T02:10:44+00:00,B232,KDARE,18 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,En Route,Arrived Inchicore Advance Starter,57,1440,03:07,00:00,03:07,00:00,To Kildare,Train,D
+2026-12-19T02:10:44+00:00,B232,KDARE,19 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,57,0,03:07,00:00,03:07,00:00,To Kildare,Train,D
