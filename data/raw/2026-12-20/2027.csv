@@ -1,0 +1,107 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-20T20:27:49+00:00,E918,CNLLY,20 Dec 2026,Bray,Howth,19:51,21:05,En Route,Departed Lansdowne Road,12,0,20:38,20:39,20:38,20:39,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,A166,CNLLY,20 Dec 2026,Dublin Connolly,Belfast,20:50,23:08,En Route,Departed Dublin Connolly,23,0,00:00,20:50,00:00,20:50,Northbound,DD/90,O
+2026-12-20T20:27:49+00:00,E819,CNLLY,20 Dec 2026,Bray,Malahide,20:11,21:26,En Route,Departed Glenageary,33,1,20:59,21:00,20:58,20:59,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,A611,CNLLY,20 Dec 2026,Rosslare Europort,Dublin Connolly,18:00,21:05,,Departed Rosslare Europort,38,0,21:05,00:00,21:05,00:00,Northbound,ICR,D
+2026-12-20T20:27:49+00:00,D925,CNLLY,20 Dec 2026,Dublin Connolly,Maynooth,21:17,22:00,No Information,,50,0,00:00,21:17,00:00,21:17,Northbound,DMU,O
+2026-12-20T20:27:49+00:00,E919,CNLLY,20 Dec 2026,Greystones,Howth,20:20,21:45,No Information,,52,0,21:18,21:19,21:18,21:19,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,D825,CNLLY,20 Dec 2026,Dublin Connolly,Dundalk,21:25,22:48,No Information,,58,0,00:00,21:25,00:00,21:25,Northbound,DMU,O
+2026-12-20T20:27:49+00:00,E820,CNLLY,20 Dec 2026,Bray,Malahide,20:51,22:06,No Information,,72,0,21:38,21:39,21:38,21:39,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E133,CNLLY,20 Dec 2026,Howth,Greystones,20:05,21:31,En Route,Departed Clontarf Road,4,0,20:30,20:31,20:30,20:31,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,P763,CNLLY,20 Dec 2026,Maynooth,Dublin Connolly,19:55,20:39,En Route,Departed Pelletstown,13,1,20:40,00:00,20:39,00:00,Southbound,DMU,D
+2026-12-20T20:27:49+00:00,A913,CNLLY,20 Dec 2026,Sligo,Dublin Connolly,17:05,20:24,En Route,Departed Navan Road Parkway,20,23,20:47,00:00,20:24,00:00,Southbound,ICR,D
+2026-12-20T20:27:49+00:00,P724,CNLLY,20 Dec 2026,Drogheda,Dublin Connolly,19:43,20:43,En Route,Departed Malahide,22,6,20:49,00:00,20:43,00:00,Southbound,DMU,D
+2026-12-20T20:27:49+00:00,E234,CNLLY,20 Dec 2026,Malahide,Bray,20:24,21:40,No Information,,24,0,20:50,20:51,20:50,20:51,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,P764,CNLLY,20 Dec 2026,Maynooth,Dublin Connolly,20:25,21:09,En Route,Departed Maynooth,42,0,21:09,00:00,21:09,00:00,Southbound,DMU,D
+2026-12-20T20:27:49+00:00,E135,CNLLY,20 Dec 2026,Howth,Greystones,20:45,22:11,No Information,,44,0,21:10,21:11,21:10,21:11,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E236,CNLLY,20 Dec 2026,Malahide,Bray,21:04,22:20,No Information,,64,0,21:30,21:31,21:30,21:31,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,P726,CNLLY,20 Dec 2026,Drogheda,Dublin Connolly,20:43,21:43,No Information,,76,0,21:43,00:00,21:43,00:00,Southbound,ICR,D
+2026-12-20T20:27:49+00:00,E137,CNLLY,20 Dec 2026,Howth,Greystones,21:25,22:51,No Information,,84,0,21:50,21:51,21:50,21:51,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,P766,CNLLY,20 Dec 2026,Maynooth,Dublin Connolly,21:09,21:53,No Information,,86,0,21:53,00:00,21:53,00:00,Southbound,DMU,D
+2026-12-20T20:27:49+00:00,E918,PERSE,20 Dec 2026,Bray,Howth,19:51,21:05,En Route,Departed Lansdowne Road,6,0,20:32,20:33,20:32,20:33,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E819,PERSE,20 Dec 2026,Bray,Malahide,20:11,21:26,En Route,Departed Glenageary,27,1,20:53,20:54,20:52,20:53,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,A611,PERSE,20 Dec 2026,Rosslare Europort,Dublin Connolly,18:00,21:05,,Departed Rosslare Europort,33,0,20:59,21:00,20:59,21:00,Northbound,ICR,S
+2026-12-20T20:27:49+00:00,E919,PERSE,20 Dec 2026,Greystones,Howth,20:20,21:45,No Information,,46,0,21:12,21:13,21:12,21:13,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E820,PERSE,20 Dec 2026,Bray,Malahide,20:51,22:06,No Information,,66,0,21:32,21:33,21:32,21:33,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E920,PERSE,20 Dec 2026,Greystones,Howth,21:00,22:25,No Information,,86,0,21:52,21:53,21:52,21:53,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E133,PERSE,20 Dec 2026,Howth,Greystones,20:05,21:31,En Route,Departed Clontarf Road,9,0,20:35,20:36,20:35,20:36,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E234,PERSE,20 Dec 2026,Malahide,Bray,20:24,21:40,No Information,,29,0,20:55,20:56,20:55,20:56,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E135,PERSE,20 Dec 2026,Howth,Greystones,20:45,22:11,No Information,,49,0,21:15,21:16,21:15,21:16,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E236,PERSE,20 Dec 2026,Malahide,Bray,21:04,22:20,No Information,,69,0,21:35,21:36,21:35,21:36,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E137,PERSE,20 Dec 2026,Howth,Greystones,21:25,22:51,No Information,,89,0,21:55,21:56,21:55,21:56,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E918,TARA,20 Dec 2026,Bray,Howth,19:51,21:05,En Route,Departed Lansdowne Road,8,0,20:34,20:35,20:34,20:35,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E819,TARA,20 Dec 2026,Bray,Malahide,20:11,21:26,En Route,Departed Glenageary,29,1,20:55,20:56,20:54,20:55,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,A611,TARA,20 Dec 2026,Rosslare Europort,Dublin Connolly,18:00,21:05,,Departed Rosslare Europort,35,0,21:01,21:02,21:01,21:02,Northbound,ICR,S
+2026-12-20T20:27:49+00:00,E919,TARA,20 Dec 2026,Greystones,Howth,20:20,21:45,No Information,,48,0,21:14,21:15,21:14,21:15,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E820,TARA,20 Dec 2026,Bray,Malahide,20:51,22:06,No Information,,68,0,21:34,21:35,21:34,21:35,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E920,TARA,20 Dec 2026,Greystones,Howth,21:00,22:25,No Information,,88,0,21:54,21:55,21:54,21:55,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E133,TARA,20 Dec 2026,Howth,Greystones,20:05,21:31,En Route,Departed Clontarf Road,7,0,20:33,20:34,20:33,20:34,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E234,TARA,20 Dec 2026,Malahide,Bray,20:24,21:40,No Information,,27,0,20:53,20:54,20:53,20:54,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E135,TARA,20 Dec 2026,Howth,Greystones,20:45,22:11,No Information,,47,0,21:13,21:14,21:13,21:14,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E236,TARA,20 Dec 2026,Malahide,Bray,21:04,22:20,No Information,,67,0,21:33,21:34,21:33,21:34,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E137,TARA,20 Dec 2026,Howth,Greystones,21:25,22:51,No Information,,87,0,21:53,21:54,21:53,21:54,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,A230,HSTON,20 Dec 2026,Dublin Heuston,Cork,21:00,23:31,En Route,Departed Dublin Heuston,33,0,00:00,21:00,00:00,21:00,To Cork,ICR,O
+2026-12-20T20:27:49+00:00,A713,HSTON,20 Dec 2026,Galway,Dublin Heuston,18:00,20:27,En Route,Departed Park West and Cherry Orchard,7,7,20:34,00:00,20:27,00:00,To Dublin Heuston,ICR,D
+2026-12-20T20:27:49+00:00,A411,HSTON,20 Dec 2026,Limerick,Dublin Heuston,18:20,20:41,En Route,Departed Sallins,20,6,20:47,00:00,20:41,00:00,To Dublin Heuston,ICR,D
+2026-12-20T20:27:49+00:00,A509,HSTON,20 Dec 2026,Waterford,Dublin Heuston,18:25,20:50,En Route,Arrived Newbridge,25,2,20:52,00:00,20:50,00:00,To Dublin Heuston,ICR,D
+2026-12-20T20:27:49+00:00,A227,HSTON,20 Dec 2026,Cork,Dublin Heuston,18:25,20:59,En Route,Arrived Monasterevin,35,3,21:02,00:00,20:59,00:00,To Dublin Heuston,MK4,D
+2026-12-20T20:27:49+00:00,A807,HSTON,20 Dec 2026,Westport,Dublin Heuston,17:50,21:09,En Route,Departed Geashill,50,8,21:17,00:00,21:09,00:00,To Dublin Heuston,ICR,D
+2026-12-20T20:27:49+00:00,A311,HSTON,20 Dec 2026,Tralee,Dublin Heuston,17:50,21:33,En Route,Departed Templemore,66,0,21:33,00:00,21:33,00:00,To Dublin Heuston,ICR,D
+2026-12-20T20:27:49+00:00,P207,HSTON,20 Dec 2026,Portlaoise,Dublin Heuston,20:30,21:41,No Information,,74,0,21:41,00:00,21:41,00:00,To Dublin Heuston,ICR,D
+2026-12-20T20:27:49+00:00,A712,HSTON,20 Dec 2026,Dublin Heuston,Galway,20:30,22:48,En Route,Arrived Inchicore Advance Starter,3,0,00:00,20:30,00:00,20:30,To Galway,ICR,O
+2026-12-20T20:27:49+00:00,A410,HSTON,20 Dec 2026,Dublin Heuston,Limerick,21:10,23:16,En Route,Departed Dublin Heuston,43,0,00:00,21:10,00:00,21:10,To Limerick,ICR,O
+2026-12-20T20:27:49+00:00,E919,BRAY,20 Dec 2026,Greystones,Howth,20:20,21:45,No Information,,4,0,20:30,20:31,20:30,20:31,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E820,BRAY,20 Dec 2026,Bray,Malahide,20:51,22:06,No Information,,24,0,00:00,20:51,00:00,20:51,Northbound,DART10,O
+2026-12-20T20:27:49+00:00,E920,BRAY,20 Dec 2026,Greystones,Howth,21:00,22:25,No Information,,44,0,21:10,21:11,21:10,21:11,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E921,BRAY,20 Dec 2026,Greystones,Howth,21:34,23:02,No Information,,78,0,21:44,21:45,21:44,21:45,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E131,BRAY,20 Dec 2026,Howth,Greystones,19:25,20:51,En Route,Departed Glenageary,17,5,20:43,20:44,20:38,20:39,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E232,BRAY,20 Dec 2026,Malahide,Bray,19:44,21:00,En Route,Arrived Booterstown,33,0,21:00,00:00,21:00,00:00,Southbound,DART10,D
+2026-12-20T20:27:49+00:00,E133,BRAY,20 Dec 2026,Howth,Greystones,20:05,21:31,En Route,Departed Clontarf Road,52,0,21:18,21:19,21:18,21:19,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E234,BRAY,20 Dec 2026,Malahide,Bray,20:24,21:40,No Information,,73,0,21:40,00:00,21:40,00:00,Southbound,DART10,D
+2026-12-20T20:27:49+00:00,E819,DLERY,20 Dec 2026,Bray,Malahide,20:11,21:26,En Route,Departed Glenageary,5,1,20:32,20:32,20:31,20:31,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,A611,DLERY,20 Dec 2026,Rosslare Europort,Dublin Connolly,18:00,21:05,,Departed Rosslare Europort,17,0,20:42,20:44,20:42,20:44,Northbound,ICR,S
+2026-12-20T20:27:49+00:00,E919,DLERY,20 Dec 2026,Greystones,Howth,20:20,21:45,No Information,,24,0,20:51,20:51,20:51,20:51,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E820,DLERY,20 Dec 2026,Bray,Malahide,20:51,22:06,No Information,,44,0,21:11,21:11,21:11,21:11,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E920,DLERY,20 Dec 2026,Greystones,Howth,21:00,22:25,No Information,,64,0,21:31,21:31,21:31,21:31,Northbound,DART10,S
+2026-12-20T20:27:49+00:00,E232,DLERY,20 Dec 2026,Malahide,Bray,19:44,21:00,En Route,Arrived Booterstown,9,0,20:35,20:36,20:36,20:36,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E133,DLERY,20 Dec 2026,Howth,Greystones,20:05,21:31,En Route,Departed Clontarf Road,30,1,20:56,20:57,20:56,20:56,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E234,DLERY,20 Dec 2026,Malahide,Bray,20:24,21:40,No Information,,49,0,21:16,21:16,21:16,21:16,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E135,DLERY,20 Dec 2026,Howth,Greystones,20:45,22:11,No Information,,69,0,21:36,21:36,21:36,21:36,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E236,DLERY,20 Dec 2026,Malahide,Bray,21:04,22:20,No Information,,89,0,21:56,21:56,21:56,21:56,Southbound,DART10,S
+2026-12-20T20:27:49+00:00,E917,HOWTH,20 Dec 2026,Bray,Howth,19:11,20:25,En Route,Departed Sutton,5,7,20:32,00:00,20:25,00:00,Northbound,DART10,D
+2026-12-20T20:27:49+00:00,E918,HOWTH,20 Dec 2026,Bray,Howth,19:51,21:05,En Route,Departed Lansdowne Road,38,0,21:05,00:00,21:05,00:00,Northbound,DART10,D
+2026-12-20T20:27:49+00:00,E919,HOWTH,20 Dec 2026,Greystones,Howth,20:20,21:45,No Information,,78,0,21:45,00:00,21:45,00:00,Northbound,DART10,D
+2026-12-20T20:27:49+00:00,E135,HOWTH,20 Dec 2026,Howth,Greystones,20:45,22:11,No Information,,18,0,00:00,20:45,00:00,20:45,Southbound,DART10,O
+2026-12-20T20:27:49+00:00,E137,HOWTH,20 Dec 2026,Howth,Greystones,21:25,22:51,No Information,,58,0,00:00,21:25,00:00,21:25,Southbound,DART10,O
+2026-12-20T20:27:49+00:00,D822,MHIDE,20 Dec 2026,Dublin Connolly,Drogheda,20:10,21:11,En Route,Departed Clongriffin,7,1,20:33,20:34,20:33,20:33,Northbound,DMU,S
+2026-12-20T20:27:49+00:00,E818,MHIDE,20 Dec 2026,Greystones,Malahide,19:18,20:46,En Route,Departed Killester,20,1,20:47,00:00,20:46,00:00,Northbound,DART10,D
+2026-12-20T20:27:49+00:00,E819,MHIDE,20 Dec 2026,Bray,Malahide,20:11,21:26,En Route,Departed Glenageary,60,1,21:27,00:00,21:26,00:00,Northbound,DART10,D
+2026-12-20T20:27:49+00:00,D825,MHIDE,20 Dec 2026,Dublin Connolly,Dundalk,21:25,22:48,No Information,,81,0,21:48,21:48,21:48,21:48,Northbound,DMU,S
+2026-12-20T20:27:49+00:00,E236,MHIDE,20 Dec 2026,Malahide,Bray,21:04,22:20,No Information,,37,0,00:00,21:04,00:00,21:04,Southbound,DART10,O
+2026-12-20T20:27:49+00:00,P726,MHIDE,20 Dec 2026,Drogheda,Dublin Connolly,20:43,21:43,No Information,,53,0,21:19,21:20,21:19,21:20,Southbound,ICR,S
+2026-12-20T20:27:49+00:00,E238,MHIDE,20 Dec 2026,Malahide,Bray,21:44,23:00,No Information,,77,0,00:00,21:44,00:00,21:44,Southbound,DART10,O
+2026-12-20T20:27:49+00:00,D923,MYNTH,20 Dec 2026,Dublin Connolly,Maynooth,20:17,21:00,En Route,Departed Drumcondra,35,2,21:02,00:00,21:00,00:00,Northbound,DMU,D
+2026-12-20T20:27:49+00:00,P766,MYNTH,20 Dec 2026,Maynooth,Dublin Connolly,21:09,21:53,No Information,,42,0,00:00,21:09,00:00,21:09,Southbound,DMU,O
+2026-12-20T20:27:49+00:00,A915,MYNTH,20 Dec 2026,Sligo,Dublin Connolly,19:05,22:07,En Route,Departed Dromod,83,15,21:48,21:50,21:33,21:35,Southbound,ICR,S
+2026-12-20T20:27:49+00:00,D822,DGHDA,20 Dec 2026,Dublin Connolly,Drogheda,20:10,21:11,En Route,Departed Clongriffin,44,0,21:11,00:00,21:11,00:00,Northbound,DMU,D
+2026-12-20T20:27:49+00:00,A166,DGHDA,20 Dec 2026,Dublin Connolly,Belfast,20:50,23:08,En Route,Departed Dublin Connolly,62,0,21:27,21:29,21:27,21:29,Northbound,DD/90,S
+2026-12-20T20:27:49+00:00,P726,DGHDA,20 Dec 2026,Drogheda,Dublin Connolly,20:43,21:43,No Information,,16,0,00:00,20:43,00:00,20:43,Southbound,ICR,O
+2026-12-20T20:27:49+00:00,A165,DGHDA,20 Dec 2026,Belfast,Dublin Connolly,20:05,22:15,En Route,Departed Belfast,72,0,21:36,21:39,21:36,21:39,Southbound,DD/90,S
+2026-12-20T20:27:49+00:00,P207,KDARE,20 Dec 2026,Portlaoise,Dublin Heuston,20:30,21:41,No Information,,27,0,20:53,20:54,20:53,20:54,To Dublin Heuston,ICR,S
+2026-12-20T20:27:49+00:00,A410,KDARE,20 Dec 2026,Dublin Heuston,Limerick,21:10,23:16,En Route,Departed Dublin Heuston,73,0,21:38,21:40,21:38,21:40,To Limerick,ICR,S
+2026-12-20T20:27:49+00:00,D206,KDARE,20 Dec 2026,Dublin Heuston,Portlaoise,20:20,21:32,En Route,Departed Inchicore Advance Starter,41,1,21:07,21:08,21:06,21:07,To Portlaoise,ICR,S
+2026-12-20T20:27:49+00:00,D524,CORK,20 Dec 2026,Cork,Cobh,21:00,21:26,No Information,,33,0,00:00,21:00,00:00,21:00,To Cobh,DMU,O
+2026-12-20T20:27:49+00:00,A224,CORK,20 Dec 2026,Dublin Heuston,Cork,18:00,20:29,En Route,Departed Killarney Junction,0,-2,20:27,00:00,20:29,00:00,To Cork,ICR,D
+2026-12-20T20:27:49+00:00,P523,CORK,20 Dec 2026,Cobh,Cork,20:30,20:55,No Information,,28,0,20:55,00:00,20:55,00:00,To Cork,DMU,D
+2026-12-20T20:27:49+00:00,P573,CORK,20 Dec 2026,Midleton,Cork,20:45,21:08,No Information,,41,0,21:08,00:00,21:08,00:00,To Cork,DMU,D
+2026-12-20T20:27:49+00:00,A313,CORK,20 Dec 2026,Tralee,Cork,19:15,21:15,En Route,Departed Tralee,48,0,21:15,00:00,21:15,00:00,To Cork,ICR,D
+2026-12-20T20:27:49+00:00,A226,CORK,20 Dec 2026,Dublin Heuston,Cork,19:00,21:27,En Route,Arrived LJ458,69,9,21:36,00:00,21:27,00:00,To Cork,MK4,D
+2026-12-20T20:27:49+00:00,D542,CORK,20 Dec 2026,Mallow,Cork,21:18,21:43,No Information,,76,0,21:43,00:00,21:43,00:00,To Cork,DMU,D
+2026-12-20T20:27:49+00:00,P524,CORK,20 Dec 2026,Cobh,Cork,21:30,21:55,No Information,,88,0,21:55,00:00,21:55,00:00,To Cork,DMU,D
+2026-12-20T20:27:49+00:00,P542,CORK,20 Dec 2026,Cork,Mallow,20:45,21:08,En Route,Departed Cork,18,0,00:00,20:45,00:00,20:45,To Mallow,DMU,O
+2026-12-20T20:27:49+00:00,D574,CORK,20 Dec 2026,Cork,Midleton,21:15,21:38,No Information,,48,0,00:00,21:15,00:00,21:15,To Midleton,DMU,O
+2026-12-20T20:27:49+00:00,A710,GALWY,20 Dec 2026,Dublin Heuston,Galway,18:45,21:27,En Route,Arrived Athlone,69,9,21:36,00:00,21:27,00:00,To Galway,ICR,D
+2026-12-20T20:27:49+00:00,A476,LMRCK,20 Dec 2026,Limerick,Ennis,20:50,21:29,No Information,,23,0,00:00,20:50,00:00,20:50,To Ennis,ICR,O
+2026-12-20T20:27:49+00:00,A406,LMRCK,20 Dec 2026,Dublin Heuston,Limerick,18:25,20:43,En Route,,31,15,20:58,00:00,20:43,00:00,To Limerick,ICR,D
+2026-12-20T20:27:49+00:00,A438,LMRCK,20 Dec 2026,Limerick Junction,Limerick,20:40,21:07,En Route,Departed Limerick Junction,40,0,21:07,00:00,21:07,00:00,To Limerick,DMU,D
+2026-12-20T20:27:49+00:00,A408,LMRCK,20 Dec 2026,Dublin Heuston,Limerick,19:25,21:45,En Route,Departed Portarlington,85,7,21:52,00:00,21:45,00:00,To Limerick,ICR,D
