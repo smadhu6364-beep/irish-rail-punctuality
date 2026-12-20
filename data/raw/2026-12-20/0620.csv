@@ -1,0 +1,3 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-20T06:20:19+00:00,P700,DGHDA,20 Dec 2026,Drogheda,Dublin Connolly,07:40,08:42,No Information,,80,0,00:00,07:40,00:00,07:40,Southbound,ICR,O
+2026-12-20T06:20:19+00:00,A470,LMRCK,20 Dec 2026,Limerick,Ennis,06:50,07:29,No Information,,30,0,00:00,06:50,00:00,06:50,To Ennis,ICR,O
