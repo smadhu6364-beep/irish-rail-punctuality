@@ -1,0 +1,33 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-20T01:03:44+00:00,E963,CNLLY,20 Dec 2026,Dublin Pearse,Howth,01:30,02:01,No Information,,32,0,01:34,01:35,01:34,01:35,Northbound,DART10,S
+2026-12-20T01:03:44+00:00,B102,CNLLY,20 Dec 2026,Dublin Pearse,Dundalk,01:40,03:14,No Information,,43,0,01:45,01:46,01:45,01:46,Northbound,DMU,S
+2026-12-20T01:03:44+00:00,B952,CNLLY,20 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,72,0,02:14,02:15,02:14,02:15,Northbound,ICR,S
+2026-12-20T01:03:44+00:00,E163,CNLLY,20 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,No Information,,32,0,00:00,01:35,00:00,01:35,Southbound,DART10,O
+2026-12-20T01:03:44+00:00,B232,CNLLY,20 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,61,0,02:03,02:04,02:03,02:04,To Kildare,ICR,S
+2026-12-20T01:03:44+00:00,E963,PERSE,20 Dec 2026,Dublin Pearse,Howth,01:30,02:01,No Information,,27,0,00:00,01:30,00:00,01:30,Northbound,DART10,O
+2026-12-20T01:03:44+00:00,B102,PERSE,20 Dec 2026,Dublin Pearse,Dundalk,01:40,03:14,No Information,,37,0,00:00,01:40,00:00,01:40,Northbound,DMU,O
+2026-12-20T01:03:44+00:00,B952,PERSE,20 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,67,0,00:00,02:10,00:00,02:10,Northbound,ICR,O
+2026-12-20T01:03:44+00:00,E163,PERSE,20 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,No Information,,37,0,01:39,01:40,01:39,01:40,Southbound,DART10,S
+2026-12-20T01:03:44+00:00,B232,PERSE,20 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,55,0,00:00,01:58,00:00,01:58,To Kildare,ICR,O
+2026-12-20T01:03:44+00:00,E963,TARA,20 Dec 2026,Dublin Pearse,Howth,01:30,02:01,No Information,,29,0,01:31,01:32,01:31,01:32,Northbound,DART10,S
+2026-12-20T01:03:44+00:00,B102,TARA,20 Dec 2026,Dublin Pearse,Dundalk,01:40,03:14,No Information,,39,0,01:41,01:42,01:41,01:42,Northbound,DMU,S
+2026-12-20T01:03:44+00:00,B952,TARA,20 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,No Information,,69,0,02:11,02:12,02:11,02:12,Northbound,ICR,S
+2026-12-20T01:03:44+00:00,E163,TARA,20 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,No Information,,35,0,01:37,01:38,01:37,01:38,Southbound,DART10,S
+2026-12-20T01:03:44+00:00,B232,TARA,20 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,57,0,01:59,02:00,01:59,02:00,To Kildare,ICR,S
+2026-12-20T01:03:44+00:00,E118,BRAY,19 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Departed Woodbrook,4,50,01:06,01:07,00:16,00:17,Southbound,DART,S
+2026-12-20T01:03:44+00:00,E162,BRAY,20 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,No Information,,16,0,01:18,01:19,01:18,01:19,Southbound,DART10,S
+2026-12-20T01:03:44+00:00,E162,BRAY,19 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,En Route,Departed Grand Canal Dock,37,1461,01:39,01:40,01:18,01:19,Southbound,DART,S
+2026-12-20T01:03:44+00:00,E163,BRAY,20 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,No Information,,77,0,02:19,02:20,02:19,02:20,Southbound,DART10,S
+2026-12-20T01:03:44+00:00,E162,DLERY,19 Dec 2026,Dublin Connolly,Greystones,00:35,01:29,En Route,Departed Grand Canal Dock,17,1461,01:19,01:20,00:58,00:59,Southbound,DART,S
+2026-12-20T01:03:44+00:00,E163,DLERY,20 Dec 2026,Dublin Connolly,Greystones,01:35,02:30,No Information,,56,0,01:58,01:59,01:58,01:59,Southbound,DART10,S
+2026-12-20T01:03:44+00:00,E962,HOWTH,19 Dec 2026,Dublin Pearse,Howth,00:30,01:01,En Route,Arrived Howth Junction,11,1453,01:14,00:00,01:01,00:00,Northbound,DART,D
+2026-12-20T01:03:44+00:00,E963,HOWTH,20 Dec 2026,Dublin Pearse,Howth,01:30,02:01,No Information,,58,0,02:01,00:00,02:01,00:00,Northbound,DART10,D
+2026-12-20T01:03:44+00:00,B100,MHIDE,20 Dec 2026,Dublin Pearse,Dundalk,00:40,02:15,No Information,,7,0,01:10,01:10,01:10,01:10,Northbound,DMU,S
+2026-12-20T01:03:44+00:00,B100,MHIDE,19 Dec 2026,Dublin Pearse,Dundalk,00:40,02:14,En Route,Departed Clontarf Road,19,1452,01:21,01:22,01:10,01:10,Northbound,Train,S
+2026-12-20T01:03:44+00:00,B102,MHIDE,20 Dec 2026,Dublin Pearse,Dundalk,01:40,03:14,No Information,,67,0,02:10,02:10,02:10,02:10,Northbound,DMU,S
+2026-12-20T01:03:44+00:00,B950,MYNTH,20 Dec 2026,Dublin Pearse,Maynooth,00:27,01:14,No Information,,11,0,01:14,00:00,01:14,00:00,Northbound,ICR,D
+2026-12-20T01:03:44+00:00,B950,MYNTH,19 Dec 2026,Dublin Pearse,Maynooth,00:27,01:14,En Route,Departed Drumcondra,36,1465,01:39,00:00,01:14,00:00,Northbound,Train,D
+2026-12-20T01:03:44+00:00,B100,DGHDA,20 Dec 2026,Dublin Pearse,Dundalk,00:40,02:15,No Information,,46,0,01:48,01:49,01:48,01:49,Northbound,DMU,S
+2026-12-20T01:03:44+00:00,B100,DGHDA,19 Dec 2026,Dublin Pearse,Dundalk,00:40,02:14,En Route,Departed Clontarf Road,57,1451,01:59,02:00,01:48,01:49,Northbound,Train,S
+2026-12-20T01:03:44+00:00,D833,DGHDA,19 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Donabate,32,43,01:34,01:35,00:51,00:52,To Dundalk,Train,S
+2026-12-20T01:03:44+00:00,B230,KDARE,19 Dec 2026,Dublin Pearse,Kildare,23:58,01:05,En Route,Departed Inchicore Advance Starter,42,40,01:45,00:00,01:05,00:00,To Kildare,Train,D
