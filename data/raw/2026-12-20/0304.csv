@@ -1,0 +1,3 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-20T03:04:16+00:00,B952,MYNTH,19 Dec 2026,Dublin Pearse,Maynooth,02:10,02:59,En Route,,9,1454,03:13,00:00,02:59,00:00,Northbound,Train,D
+2026-12-20T03:04:16+00:00,B232,KDARE,20 Dec 2026,Dublin Pearse,Kildare,01:58,03:07,No Information,,3,0,03:07,00:00,03:07,00:00,To Kildare,ICR,D
