@@ -1,0 +1,9 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-21T04:14:57+00:00,D900,CNLLY,21 Dec 2026,Dublin Connolly,Maynooth,05:25,06:09,No Information,,71,0,00:00,05:25,00:00,05:25,Northbound,Train,O
+2026-12-21T04:14:57+00:00,A700,HSTON,21 Dec 2026,Dublin Heuston,Galway,05:40,08:36,No Information,,86,0,00:00,05:40,00:00,05:40,To Galway,Train,O
+2026-12-21T04:14:57+00:00,E800,BRAY,21 Dec 2026,Bray,Malahide,05:35,06:56,No Information,,81,0,00:00,05:35,00:00,05:35,Northbound,DART,O
+2026-12-21T04:14:57+00:00,A701,KDARE,21 Dec 2026,Athlone,Dublin Heuston,05:15,06:53,En Route,Departed Athlone,55,-65,05:08,05:09,06:13,06:14,To Dublin Heuston,Train,S
+2026-12-21T04:14:57+00:00,D501,CORK,21 Dec 2026,Cork,Cobh,05:30,05:56,No Information,,76,0,00:00,05:30,00:00,05:30,To Cobh,Train,O
+2026-12-21T04:14:57+00:00,A201,CORK,21 Dec 2026,Cork,Dublin Heuston,05:40,08:20,No Information,,86,0,00:00,05:40,00:00,05:40,To Dublin Heuston,Train,O
+2026-12-21T04:14:57+00:00,A703,GALWY,21 Dec 2026,Galway,Dublin Heuston,05:25,07:59,No Information,,71,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
+2026-12-21T04:14:57+00:00,A401,LMRCK,21 Dec 2026,Limerick,Dublin Heuston,05:25,07:51,No Information,,71,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
