@@ -1,0 +1,4 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-22T03:59:08+00:00,D900,CNLLY,22 Dec 2026,Dublin Connolly,Maynooth,05:25,06:09,No Information,,86,0,00:00,05:25,00:00,05:25,Northbound,Train,O
+2026-12-22T03:59:08+00:00,A703,GALWY,22 Dec 2026,Galway,Dublin Heuston,05:25,07:59,No Information,,86,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
+2026-12-22T03:59:08+00:00,A401,LMRCK,22 Dec 2026,Limerick,Dublin Heuston,05:25,07:51,No Information,,86,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
