@@ -2,6 +2,11 @@
 --
 -- Notes on the raw API fields:
 --   * Late is minutes late (negative = early).
+--   * Day rollover: for trains running across midnight the API sometimes
+--     compares times on the wrong day and reports Late as about +1440
+--     (e.g. 1441 = 1 min late) or about -1440 (e.g. -1437 = 3 min late).
+--     No real train is 23 hours late or early, so any |Late| >= 1380
+--     (23 h) is shifted back by one day (1440 min). Found and fixed 23 Dec 2026.
 --   * Scharrival / Schdepart are "00:00" when they do not apply
 --     (a train has no arrival at its origin and no departure at its destination).
 --   * Times are Irish local time; snapshot_utc is UTC.
@@ -30,7 +35,12 @@ typed as (
         Status                                               as status,
         Lastlocation                                         as last_location,
         try_cast(Duein as integer)                           as due_in_min,
-        try_cast(Late as integer)                            as late_min,
+        case
+            when try_cast(Late as integer) >= 1380  then try_cast(Late as integer) - 1440
+            when try_cast(Late as integer) <= -1380 then try_cast(Late as integer) + 1440
+            else try_cast(Late as integer)
+        end                                                  as late_min,
+        try_cast(Late as integer)                            as late_min_raw,
         nullif(Scharrival, '00:00')                          as sched_arrival_hhmm,
         nullif(Schdepart,  '00:00')                          as sched_depart_hhmm,
         Origintime                                           as origin_hhmm,
