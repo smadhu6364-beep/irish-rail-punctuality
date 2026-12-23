@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-23T00:25:36+00:00,E701,CNLLY,22 Dec 2026,Greystones,Dublin Connolly,23:22,00:25,,Arrived Dublin Connolly,2,2,00:27,00:00,00:25,00:00,Northbound,DART,D
+2026-12-23T00:25:36+00:00,E951,HOWTH,22 Dec 2026,Greystones,Howth,22:52,00:19,,Arrived Howth,2,8,00:27,00:00,00:19,00:00,Northbound,DART,D
+2026-12-23T00:25:36+00:00,D940,MYNTH,22 Dec 2026,Grand Canal Dock,Maynooth,23:18,00:10,En Route,Departed Clonsilla,15,30,00:40,00:00,00:10,00:00,To Maynooth,Train,D
+2026-12-23T00:25:36+00:00,D841,DGHDA,22 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:19,En Route,Departed Rush and Lusk,33,2,00:56,00:58,00:54,00:56,To Dundalk,Train,S
