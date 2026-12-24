@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-24T22:13:21+00:00,A729,HSTON,24 Dec 2026,Galway,Dublin Heuston,19:25,22:13,En Route,Departed Park West and Cherry Orchard,1,1,22:14,00:00,22:13,00:00,To Dublin Heuston,Train,D
