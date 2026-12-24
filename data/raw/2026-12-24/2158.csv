@@ -1,0 +1,8 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-24T21:58:17+00:00,A915,CNLLY,24 Dec 2026,Sligo,Dublin Connolly,19:05,22:08,En Route,Departed Pelletstown,15,5,22:13,00:00,22:08,00:00,Southbound,Train,D
+2026-12-24T21:58:17+00:00,A229,HSTON,24 Dec 2026,Cork,Dublin Heuston,19:25,21:57,En Route,Departed Park West and Cherry Orchard,5,6,22:03,00:00,21:57,00:00,To Dublin Heuston,Train,D
+2026-12-24T21:58:17+00:00,A729,HSTON,24 Dec 2026,Galway,Dublin Heuston,19:25,22:13,En Route,Departed Sallins,16,1,22:14,00:00,22:13,00:00,To Dublin Heuston,Train,D
+2026-12-24T21:58:17+00:00,E114,BRAY,24 Dec 2026,Howth,Greystones,20:46,22:12,En Route,Departed Woodbrook,3,1,22:00,22:01,21:59,22:00,Southbound,DART,S
+2026-12-24T21:58:17+00:00,E830,MHIDE,24 Dec 2026,Greystones,Malahide,20:31,22:03,En Route,Departed Portmarnock,5,0,22:03,00:00,22:03,00:00,Northbound,DART,D
+2026-12-24T21:58:17+00:00,A226,CORK,24 Dec 2026,Dublin Heuston,Cork,19:00,21:48,En Route,Departed Killarney Junction,0,10,21:58,00:00,21:48,00:00,To Cork,Train,D
+2026-12-24T21:58:17+00:00,A728,GALWY,24 Dec 2026,Dublin Heuston,Galway,19:35,22:07,En Route,Arrived Oranmore,9,0,22:07,00:00,22:07,00:00,To Galway,Train,D
