@@ -1,0 +1,9 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-24T00:13:15+00:00,E701,CNLLY,23 Dec 2026,Greystones,Dublin Connolly,23:22,00:25,En Route,Departed Sydney Parade,18,6,00:31,00:00,00:25,00:00,Northbound,DART,D
+2026-12-24T00:13:15+00:00,E704,CNLLY,23 Dec 2026,Howth,Dublin Connolly,23:55,00:22,En Route,Departed Killester,9,0,00:22,00:00,00:22,00:00,Southbound,DART,D
+2026-12-24T00:13:15+00:00,E701,PERSE,23 Dec 2026,Greystones,Dublin Connolly,23:22,00:25,En Route,Departed Sydney Parade,10,6,00:22,00:23,00:16,00:17,Northbound,DART,S
+2026-12-24T00:13:15+00:00,E701,TARA,23 Dec 2026,Greystones,Dublin Connolly,23:22,00:25,En Route,Departed Sydney Parade,12,6,00:24,00:25,00:18,00:19,Northbound,DART,S
+2026-12-24T00:13:15+00:00,E134,BRAY,23 Dec 2026,Malahide,Greystones,23:05,00:34,En Route,Departed Killiney,10,1,00:22,00:23,00:21,00:22,Southbound,DART,S
+2026-12-24T00:13:15+00:00,E951,HOWTH,23 Dec 2026,Greystones,Howth,22:52,00:19,En Route,Departed Bayside,8,2,00:21,00:00,00:19,00:00,Northbound,DART,D
+2026-12-24T00:13:15+00:00,D940,MYNTH,23 Dec 2026,Grand Canal Dock,Maynooth,23:18,00:10,,Arrived Maynooth,2,5,00:15,00:00,00:10,00:00,To Maynooth,Train,D
+2026-12-24T00:13:15+00:00,D841,DGHDA,23 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:19,En Route,Arrived Malahide,42,-1,00:53,00:55,00:54,00:56,To Dundalk,Train,S
