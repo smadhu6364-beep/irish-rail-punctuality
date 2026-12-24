@@ -1,0 +1,12 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-24T21:43:14+00:00,P769,CNLLY,24 Dec 2026,Maynooth,Dublin Connolly,21:09,21:53,En Route,Departed Pelletstown,13,3,21:56,00:00,21:53,00:00,Southbound,Train,D
+2026-12-24T21:43:14+00:00,A915,CNLLY,24 Dec 2026,Sligo,Dublin Connolly,19:05,22:08,En Route,Arrived Maynooth,35,10,22:18,00:00,22:08,00:00,Southbound,Train,D
+2026-12-24T21:43:14+00:00,A811,HSTON,24 Dec 2026,Westport,Dublin Heuston,18:30,21:48,En Route,Departed Park West and Cherry Orchard,3,-2,21:46,00:00,21:48,00:00,To Dublin Heuston,Train,D
+2026-12-24T21:43:14+00:00,A229,HSTON,24 Dec 2026,Cork,Dublin Heuston,19:25,21:57,En Route,Departed Sallins,20,6,22:03,00:00,21:57,00:00,To Dublin Heuston,Train,D
+2026-12-24T21:43:14+00:00,A729,HSTON,24 Dec 2026,Galway,Dublin Heuston,19:25,22:13,En Route,Departed Monasterevin,32,2,22:15,00:00,22:13,00:00,To Dublin Heuston,Train,D
+2026-12-24T21:43:14+00:00,E242,BRAY,24 Dec 2026,Malahide,Bray,20:33,21:55,En Route,Arrived Woodbrook,8,-4,21:51,00:00,21:55,00:00,Southbound,DART,D
+2026-12-24T21:43:14+00:00,E114,BRAY,24 Dec 2026,Howth,Greystones,20:46,22:12,En Route,Arrived Glenageary,17,0,21:59,22:00,21:59,22:00,Southbound,DART,S
+2026-12-24T21:43:14+00:00,E928,HOWTH,24 Dec 2026,Bray,Howth,20:30,21:44,En Route,Departed Bayside,9,8,21:52,00:00,21:44,00:00,Northbound,DART,D
+2026-12-24T21:43:14+00:00,E830,MHIDE,24 Dec 2026,Greystones,Malahide,20:31,22:03,En Route,Arrived Harmonstown,18,-2,22:01,00:00,22:03,00:00,Northbound,DART,D
+2026-12-24T21:43:14+00:00,A226,CORK,24 Dec 2026,Dublin Heuston,Cork,19:00,21:48,En Route,Departed Killarney Junction,15,10,21:58,00:00,21:48,00:00,To Cork,Train,D
+2026-12-24T21:43:14+00:00,A728,GALWY,24 Dec 2026,Dublin Heuston,Galway,19:35,22:07,En Route,Arrived Attymon,24,0,22:07,00:00,22:07,00:00,To Galway,Train,D
