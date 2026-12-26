@@ -9,7 +9,7 @@ Based on 18,238 train-station delays collected so far. Delay is minutes late, wi
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
 | DART | 10077 | 4.91 | 4.80 to 5.02 | 68.0% |
-| Intercity & Commuter | 8161 | 4.86 | 4.71 to 5.02 | 69.5% |
+| Intercity & Commuter | 8161 | 4.86 | 4.70 to 5.03 | 69.5% |
 
 **Result:** DART trains are later, a small effect (r = -0.08, p = 9.68e-22).
 
@@ -18,7 +18,7 @@ Based on 18,238 train-station delays collected so far. Delay is minutes late, wi
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
 | Peak | 5945 | 4.93 | 4.78 to 5.09 | 67.6% |
-| Off-peak | 12293 | 4.87 | 4.76 to 4.98 | 69.2% |
+| Off-peak | 12293 | 4.87 | 4.76 to 4.99 | 69.2% |
 
 **Result:** Peak trains are later, a small effect (r = -0.05, p = 1.45e-07).
 
@@ -26,7 +26,7 @@ Based on 18,238 train-station delays collected so far. Delay is minutes late, wi
 
 | Group | Trains | Mean delay (min) | 95% CI | On time (within 5 min) |
 |---|---|---|---|---|
-| Weekend | 3418 | 3.69 | 3.49 to 3.90 | 79.1% |
-| Weekday | 14820 | 5.17 | 5.06 to 5.27 | 66.3% |
+| Weekend | 3418 | 3.69 | 3.50 to 3.89 | 79.1% |
+| Weekday | 14820 | 5.17 | 5.07 to 5.27 | 66.3% |
 
 **Result:** Weekday trains are later, a small effect (r = 0.20, p = 3.54e-72).
