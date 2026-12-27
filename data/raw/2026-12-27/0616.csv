@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-27T06:16:21+00:00,P700,DGHDA,27 Dec 2026,Drogheda,Dublin Connolly,07:40,08:42,No Information,,84,0,00:00,07:40,00:00,07:40,Southbound,ICR,O
