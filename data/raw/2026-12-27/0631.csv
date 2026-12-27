@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-27T06:31:25+00:00,A700,HSTON,27 Dec 2026,Dublin Heuston,Galway,08:00,10:28,No Information,,89,0,00:00,08:00,00:00,08:00,To Galway,ICR,O
+2026-12-27T06:31:25+00:00,P700,DGHDA,27 Dec 2026,Drogheda,Dublin Connolly,07:40,08:42,No Information,,69,0,00:00,07:40,00:00,07:40,Southbound,ICR,O
+2026-12-27T06:31:25+00:00,D501,CORK,27 Dec 2026,Cork,Cobh,08:00,08:26,No Information,,89,0,00:00,08:00,00:00,08:00,To Cobh,DMU,O
+2026-12-27T06:31:25+00:00,A701,GALWY,27 Dec 2026,Galway,Dublin Heuston,08:00,10:39,No Information,,89,0,00:00,08:00,00:00,08:00,To Dublin Heuston,ICR,O
