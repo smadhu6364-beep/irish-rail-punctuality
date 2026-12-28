@@ -1,0 +1,12 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-28T00:06:09+00:00,E725,CNLLY,27 Dec 2026,Bray,Dublin Connolly,23:31,00:21,En Route,Arrived Sydney Parade,18,3,00:24,00:00,00:21,00:00,Northbound,DART10,D
+2026-12-28T00:06:09+00:00,E722,CNLLY,27 Dec 2026,Howth,Dublin Connolly,23:55,00:22,En Route,Arrived Howth Junction,19,3,00:25,00:00,00:22,00:00,Southbound,DART10,D
+2026-12-28T00:06:09+00:00,E725,PERSE,27 Dec 2026,Bray,Dublin Connolly,23:31,00:21,En Route,Arrived Sydney Parade,10,3,00:15,00:16,00:12,00:13,Northbound,DART10,S
+2026-12-28T00:06:09+00:00,E725,TARA,27 Dec 2026,Bray,Dublin Connolly,23:31,00:21,En Route,Arrived Sydney Parade,12,3,00:17,00:18,00:14,00:15,Northbound,DART10,S
+2026-12-28T00:06:09+00:00,E242,BRAY,27 Dec 2026,Howth,Bray,23:15,00:30,En Route,Departed Salthill and Monkstown,25,1,00:31,00:00,00:30,00:00,Southbound,DART10,D
+2026-12-28T00:06:09+00:00,E242,DLERY,27 Dec 2026,Howth,Bray,23:15,00:30,En Route,Departed Salthill and Monkstown,1,1,00:07,00:07,00:06,00:06,Southbound,DART10,S
+2026-12-28T00:06:09+00:00,E923,HOWTH,27 Dec 2026,Greystones,Howth,22:54,00:19,En Route,Arrived Harmonstown,18,5,00:24,00:00,00:19,00:00,Northbound,DART10,D
+2026-12-28T00:06:09+00:00,D828,MHIDE,27 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:10,En Route,Departed Portmarnock,5,1,00:11,00:11,00:09,00:10,To Dundalk,DMU,S
+2026-12-28T00:06:09+00:00,D927,MYNTH,27 Dec 2026,Dublin Connolly,Maynooth,23:27,00:10,En Route,Arrived Leixlip (Louisa Bridge),9,5,00:15,00:00,00:10,00:00,Northbound,DMU,D
+2026-12-28T00:06:09+00:00,D828,DGHDA,27 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:10,En Route,Departed Portmarnock,43,1,00:48,00:49,00:47,00:48,To Dundalk,DMU,S
+2026-12-28T00:06:09+00:00,A230,CORK,27 Dec 2026,Dublin Heuston,Cork,21:00,00:20,En Route,Departed Killarney Junction,18,4,00:24,00:00,00:20,00:00,To Cork,ICR,D
