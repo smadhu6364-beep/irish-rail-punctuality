@@ -1,0 +1,7 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-28T00:21:13+00:00,E725,CNLLY,27 Dec 2026,Bray,Dublin Connolly,23:31,00:21,,Arrived Dublin Connolly,1,1,00:22,00:00,00:21,00:00,Northbound,DART10,D
+2026-12-28T00:21:13+00:00,E722,CNLLY,27 Dec 2026,Howth,Dublin Connolly,23:55,00:22,,Arrived Dublin Connolly,2,1,00:23,00:00,00:22,00:00,Southbound,DART10,D
+2026-12-28T00:21:13+00:00,E242,BRAY,27 Dec 2026,Howth,Bray,23:15,00:30,En Route,Departed Killiney,11,2,00:32,00:00,00:30,00:00,Southbound,DART10,D
+2026-12-28T00:21:13+00:00,E923,HOWTH,27 Dec 2026,Greystones,Howth,22:54,00:19,,Arrived Howth,3,5,00:24,00:00,00:19,00:00,Northbound,DART10,D
+2026-12-28T00:21:13+00:00,D828,DGHDA,27 Dec 2026,Grand Canal Dock,Dundalk,23:40,01:10,En Route,Departed Rush and Lusk,28,1,00:48,00:49,00:47,00:48,To Dundalk,DMU,S
+2026-12-28T00:21:13+00:00,A230,CORK,27 Dec 2026,Dublin Heuston,Cork,21:00,00:20,En Route,Departed Killarney Junction,3,4,00:24,00:00,00:20,00:00,To Cork,ICR,D
