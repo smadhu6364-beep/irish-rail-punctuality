@@ -1,0 +1,8 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-28T04:52:04+00:00,A100,CNLLY,28 Dec 2026,Dublin Connolly,Belfast,05:50,07:58,No Information,,58,0,00:00,05:50,00:00,05:50,Northbound,Train,O
+2026-12-28T04:52:04+00:00,D900,CNLLY,28 Dec 2026,Dublin Connolly,Maynooth,05:58,06:41,No Information,,66,0,00:00,05:58,00:00,05:58,Northbound,Train,O
+2026-12-28T04:52:04+00:00,E800,PERSE,28 Dec 2026,Dublin Pearse,Malahide,06:16,06:49,No Information,,84,0,00:00,06:16,00:00,06:16,Northbound,DART,O
+2026-12-28T04:52:04+00:00,E800,TARA,28 Dec 2026,Dublin Pearse,Malahide,06:16,06:49,No Information,,86,0,06:17,06:18,06:17,06:18,Northbound,DART,S
+2026-12-28T04:52:04+00:00,E801,BRAY,28 Dec 2026,Bray,Malahide,06:12,07:27,No Information,,80,0,00:00,06:12,00:00,06:12,Northbound,DART,O
+2026-12-28T04:52:04+00:00,P701,DGHDA,28 Dec 2026,Drogheda,Dublin Connolly,06:20,07:22,No Information,,88,0,00:00,06:20,00:00,06:20,Southbound,Train,O
+2026-12-28T04:52:04+00:00,P200,KDARE,28 Dec 2026,Portlaoise,Dublin Heuston,05:30,06:42,No Information,,62,0,05:53,05:54,05:53,05:54,To Dublin Heuston,Train,S
