@@ -1,0 +1,4 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-28T04:36:59+00:00,A100,CNLLY,28 Dec 2026,Dublin Connolly,Belfast,05:50,07:58,No Information,,73,0,00:00,05:50,00:00,05:50,Northbound,Train,O
+2026-12-28T04:36:59+00:00,D900,CNLLY,28 Dec 2026,Dublin Connolly,Maynooth,05:58,06:41,No Information,,81,0,00:00,05:58,00:00,05:58,Northbound,Train,O
+2026-12-28T04:36:59+00:00,P200,KDARE,28 Dec 2026,Portlaoise,Dublin Heuston,05:30,06:42,No Information,,77,0,05:53,05:54,05:53,05:54,To Dublin Heuston,Train,S
