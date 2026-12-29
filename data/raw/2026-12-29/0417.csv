@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-29T04:17:04+00:00,A700,HSTON,29 Dec 2026,Dublin Heuston,Galway,05:40,08:36,No Information,,83,0,00:00,05:40,00:00,05:40,To Galway,Train,O
+2026-12-29T04:17:04+00:00,A201,CORK,29 Dec 2026,Cork,Dublin Heuston,05:40,08:33,No Information,,83,0,00:00,05:40,00:00,05:40,To Dublin Heuston,Train,O
+2026-12-29T04:17:04+00:00,D550,CORK,29 Dec 2026,Cork,Midleton,05:45,06:08,No Information,,88,0,00:00,05:45,00:00,05:45,To Midleton,Train,O
+2026-12-29T04:17:04+00:00,A703,GALWY,29 Dec 2026,Galway,Dublin Heuston,05:25,07:59,No Information,,68,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
