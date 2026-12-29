@@ -1,0 +1,16 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-29T23:57:57+00:00,E712,CNLLY,29 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Departed Tara Street,4,-1,00:01,00:00,00:02,00:00,Northbound,DART,D
+2026-12-29T23:57:57+00:00,E714,CNLLY,29 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Departed Blackrock,24,-1,00:21,00:00,00:22,00:00,Northbound,DART,D
+2026-12-29T23:57:57+00:00,P773,CNLLY,29 Dec 2026,Maynooth,Dublin Connolly,23:10,23:53,,Arrived Dublin Connolly,1,5,23:58,00:00,23:53,00:00,Southbound,Train,D
+2026-12-29T23:57:57+00:00,E711,CNLLY,29 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,En Route,Arrived Clontarf Road,6,0,00:03,00:00,00:03,00:00,Southbound,DART,D
+2026-12-29T23:57:57+00:00,E713,CNLLY,29 Dec 2026,Howth,Dublin Connolly,23:59,00:26,No Information,,29,0,00:26,00:00,00:26,00:00,Southbound,DART,D
+2026-12-29T23:57:57+00:00,E714,PERSE,29 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Departed Blackrock,15,-1,00:11,00:12,00:12,00:13,Northbound,DART,S
+2026-12-29T23:57:57+00:00,E714,TARA,29 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Departed Blackrock,17,-1,00:13,00:14,00:14,00:15,Northbound,DART,S
+2026-12-29T23:57:57+00:00,E248,BRAY,29 Dec 2026,Howth,Bray,22:46,00:01,En Route,Arrived Woodbrook,6,2,00:03,00:00,00:01,00:00,Southbound,DART,D
+2026-12-29T23:57:57+00:00,E118,BRAY,29 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Departed Dun Laoghaire,22,2,00:18,00:19,00:16,00:17,Southbound,DART,S
+2026-12-29T23:57:57+00:00,E933,HOWTH,29 Dec 2026,Bray,Howth,22:57,00:11,En Route,Departed Raheny,15,1,00:12,00:00,00:11,00:00,Northbound,DART,D
+2026-12-29T23:57:57+00:00,E713,HOWTH,29 Dec 2026,Howth,Dublin Connolly,23:59,00:26,No Information,,2,0,00:00,23:59,00:00,23:59,Southbound,DART,O
+2026-12-29T23:57:57+00:00,D833,MHIDE,29 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Clontarf Road,17,1,00:13,00:14,00:13,00:13,To Dundalk,Train,S
+2026-12-29T23:57:57+00:00,D935,MYNTH,29 Dec 2026,Dublin Connolly,Maynooth,23:27,00:10,En Route,Departed Clonsilla,17,4,00:14,00:00,00:10,00:00,Northbound,Train,D
+2026-12-29T23:57:57+00:00,D833,DGHDA,29 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Clontarf Road,55,0,00:51,00:52,00:51,00:52,To Dundalk,Train,S
+2026-12-29T23:57:57+00:00,D226,KDARE,29 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,,Arrived Kildare,3,0,00:00,00:00,00:00,00:00,To Kildare,Train,D
