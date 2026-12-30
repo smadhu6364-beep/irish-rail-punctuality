@@ -1,0 +1,65 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-30T23:15:51+00:00,P423,CNLLY,30 Dec 2026,Hazelhatch,Grand Canal Dock,22:42,23:26,En Route,Arrived Drumcondra,5,4,23:19,23:20,23:15,23:16,Northbound,Train,S
+2026-12-30T23:15:51+00:00,E932,CNLLY,30 Dec 2026,Bray,Howth,22:27,23:41,En Route,Arrived Grand Canal Dock,10,10,23:24,23:25,23:14,23:15,Northbound,DART,S
+2026-12-30T23:15:51+00:00,D935,CNLLY,30 Dec 2026,Dublin Connolly,Maynooth,23:27,00:10,No Information,,12,0,00:00,23:27,00:00,23:27,Northbound,Train,O
+2026-12-30T23:15:51+00:00,E834,CNLLY,30 Dec 2026,Greystones,Malahide,22:31,23:57,En Route,Arrived Sandymount,15,0,23:29,23:30,23:29,23:30,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E933,CNLLY,30 Dec 2026,Bray,Howth,22:57,00:11,En Route,Departed Sandycove,31,1,23:45,23:46,23:44,23:45,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E712,CNLLY,30 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Departed Woodbrook,47,0,00:02,00:00,00:02,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E714,CNLLY,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,No Information,,67,0,00:22,00:00,00:22,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E118,CNLLY,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Kilbarrack,16,1,23:30,23:31,23:29,23:30,Southbound,DART,S
+2026-12-30T23:15:51+00:00,D426,CNLLY,30 Dec 2026,Grand Canal Dock,Hazelhatch,23:30,00:19,No Information,,24,0,23:38,23:39,23:38,23:39,Southbound,Train,S
+2026-12-30T23:15:51+00:00,E710,CNLLY,30 Dec 2026,Howth,Dublin Connolly,23:20,23:47,No Information,,32,0,23:47,00:00,23:47,00:00,Southbound,DART,D
+2026-12-30T23:15:51+00:00,P773,CNLLY,30 Dec 2026,Maynooth,Dublin Connolly,23:10,23:53,En Route,Arrived Leixlip (Louisa Bridge),40,2,23:55,00:00,23:53,00:00,Southbound,Train,D
+2026-12-30T23:15:51+00:00,E711,CNLLY,30 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,No Information,,48,0,00:03,00:00,00:03,00:00,Southbound,DART,D
+2026-12-30T23:15:51+00:00,E713,CNLLY,30 Dec 2026,Howth,Dublin Connolly,23:59,00:26,No Information,,71,0,00:26,00:00,00:26,00:00,Southbound,DART,D
+2026-12-30T23:15:51+00:00,D833,CNLLY,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,,Arrived Dundalk,38,0,23:52,23:53,23:52,23:53,To Dundalk,Train,S
+2026-12-30T23:15:51+00:00,E932,PERSE,30 Dec 2026,Bray,Howth,22:27,23:41,En Route,Arrived Grand Canal Dock,3,9,23:17,23:18,23:08,23:09,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E834,PERSE,30 Dec 2026,Greystones,Malahide,22:31,23:57,En Route,Arrived Sandymount,9,0,23:23,23:24,23:23,23:24,Northbound,DART,S
+2026-12-30T23:15:51+00:00,P423,PERSE,30 Dec 2026,Hazelhatch,Grand Canal Dock,22:42,23:26,En Route,Arrived Drumcondra,12,5,23:26,23:27,23:21,23:22,Northbound,Train,S
+2026-12-30T23:15:51+00:00,E933,PERSE,30 Dec 2026,Bray,Howth,22:57,00:11,En Route,Departed Sandycove,25,1,23:39,23:40,23:38,23:39,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E712,PERSE,30 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Departed Woodbrook,39,0,23:53,23:54,23:53,23:54,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E714,PERSE,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,No Information,,58,0,00:12,00:13,00:12,00:13,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E248,PERSE,30 Dec 2026,Howth,Bray,22:46,00:01,En Route,Departed Dublin Connolly,4,2,23:18,23:19,23:16,23:17,Southbound,DART,S
+2026-12-30T23:15:51+00:00,D426,PERSE,30 Dec 2026,Grand Canal Dock,Hazelhatch,23:30,00:19,No Information,,18,0,23:32,23:33,23:32,23:33,Southbound,Train,S
+2026-12-30T23:15:51+00:00,E118,PERSE,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Kilbarrack,21,1,23:35,23:36,23:34,23:35,Southbound,DART,S
+2026-12-30T23:15:51+00:00,D833,PERSE,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,,Arrived Dundalk,32,0,23:46,23:47,23:46,23:47,To Dundalk,Train,S
+2026-12-30T23:15:51+00:00,E932,TARA,30 Dec 2026,Bray,Howth,22:27,23:41,En Route,Arrived Grand Canal Dock,6,10,23:20,23:21,23:10,23:11,Northbound,DART,S
+2026-12-30T23:15:51+00:00,P423,TARA,30 Dec 2026,Hazelhatch,Grand Canal Dock,22:42,23:26,En Route,Arrived Drumcondra,9,4,23:23,23:24,23:19,23:20,Northbound,Train,S
+2026-12-30T23:15:51+00:00,E834,TARA,30 Dec 2026,Greystones,Malahide,22:31,23:57,En Route,Arrived Sandymount,11,0,23:25,23:26,23:25,23:26,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E933,TARA,30 Dec 2026,Bray,Howth,22:57,00:11,En Route,Departed Sandycove,27,1,23:41,23:42,23:40,23:41,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E712,TARA,30 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Departed Woodbrook,42,1,23:56,23:57,23:55,23:56,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E714,TARA,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,No Information,,60,0,00:14,00:15,00:14,00:15,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E248,TARA,30 Dec 2026,Howth,Bray,22:46,00:01,En Route,Departed Dublin Connolly,2,2,23:16,23:17,23:14,23:15,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E118,TARA,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Kilbarrack,19,1,23:33,23:34,23:32,23:33,Southbound,DART,S
+2026-12-30T23:15:51+00:00,D426,TARA,30 Dec 2026,Grand Canal Dock,Hazelhatch,23:30,00:19,No Information,,20,0,23:34,23:35,23:34,23:35,Southbound,Train,S
+2026-12-30T23:15:51+00:00,D833,TARA,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,,Arrived Dundalk,34,0,23:48,23:49,23:48,23:49,To Dundalk,Train,S
+2026-12-30T23:15:51+00:00,A731,HSTON,30 Dec 2026,Galway,Dublin Heuston,20:50,23:35,En Route,Departed Newbridge,20,0,23:35,00:00,23:35,00:00,To Dublin Heuston,Train,D
+2026-12-30T23:15:51+00:00,P229,HSTON,30 Dec 2026,Portlaoise,Dublin Heuston,22:30,23:42,En Route,Departed Sallins,30,3,23:45,00:00,23:42,00:00,To Dublin Heuston,Train,D
+2026-12-30T23:15:51+00:00,E714,BRAY,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,No Information,,16,0,23:30,23:31,23:30,23:31,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E246,BRAY,30 Dec 2026,Malahide,Bray,22:03,23:20,En Route,Arrived Woodbrook,8,3,23:23,00:00,23:20,00:00,Southbound,DART,D
+2026-12-30T23:15:51+00:00,E116,BRAY,30 Dec 2026,Howth,Greystones,22:19,23:45,En Route,Arrived Sandycove,20,2,23:34,23:35,23:32,23:33,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E117,BRAY,30 Dec 2026,Malahide,Greystones,22:33,00:00,En Route,Departed Sydney Parade,33,0,23:47,23:48,23:47,23:48,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E248,BRAY,30 Dec 2026,Howth,Bray,22:46,00:01,En Route,Departed Dublin Connolly,48,2,00:03,00:00,00:01,00:00,Southbound,DART,D
+2026-12-30T23:15:51+00:00,E118,BRAY,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Kilbarrack,63,1,00:17,00:18,00:16,00:17,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E933,DLERY,30 Dec 2026,Bray,Howth,22:57,00:11,En Route,Departed Sandycove,3,1,23:18,23:18,23:17,23:17,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E712,DLERY,30 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Departed Woodbrook,18,1,23:32,23:33,23:32,23:32,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E714,DLERY,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,No Information,,36,0,23:51,23:51,23:51,23:51,Northbound,DART,S
+2026-12-30T23:15:51+00:00,E117,DLERY,30 Dec 2026,Malahide,Greystones,22:33,00:00,En Route,Departed Sydney Parade,11,1,23:25,23:26,23:25,23:25,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E248,DLERY,30 Dec 2026,Howth,Bray,22:46,00:01,En Route,Departed Dublin Connolly,24,2,23:39,23:39,23:37,23:37,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E118,DLERY,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Kilbarrack,41,1,23:56,23:56,23:55,23:55,Southbound,DART,S
+2026-12-30T23:15:51+00:00,E931,HOWTH,30 Dec 2026,Bray,Howth,21:57,23:11,En Route,Arrived Bayside,9,13,23:24,00:00,23:11,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E932,HOWTH,30 Dec 2026,Bray,Howth,22:27,23:41,En Route,Arrived Grand Canal Dock,36,10,23:51,00:00,23:41,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E933,HOWTH,30 Dec 2026,Bray,Howth,22:57,00:11,En Route,Departed Sandycove,57,1,00:12,00:00,00:11,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E710,HOWTH,30 Dec 2026,Howth,Dublin Connolly,23:20,23:47,No Information,,5,0,00:00,23:20,00:00,23:20,Southbound,DART,O
+2026-12-30T23:15:51+00:00,E713,HOWTH,30 Dec 2026,Howth,Dublin Connolly,23:59,00:26,No Information,,44,0,00:00,23:59,00:00,23:59,Southbound,DART,O
+2026-12-30T23:15:51+00:00,D831,MHIDE,30 Dec 2026,Dublin Connolly,Dundalk,22:55,00:19,En Route,Arrived Howth Junction,11,8,23:25,23:26,23:18,23:18,Northbound,Train,S
+2026-12-30T23:15:51+00:00,E833,MHIDE,30 Dec 2026,Bray,Malahide,22:12,23:27,En Route,Arrived Harmonstown,19,7,23:34,00:00,23:27,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E834,MHIDE,30 Dec 2026,Greystones,Malahide,22:31,23:57,En Route,Arrived Sandymount,43,1,23:58,00:00,23:57,00:00,Northbound,DART,D
+2026-12-30T23:15:51+00:00,E711,MHIDE,30 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,No Information,,20,0,00:00,23:35,00:00,23:35,Southbound,DART,O
+2026-12-30T23:15:51+00:00,D833,MHIDE,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,,Arrived Dundalk,58,0,00:13,00:13,00:13,00:13,To Dundalk,Train,S
+2026-12-30T23:15:51+00:00,D935,MYNTH,30 Dec 2026,Dublin Connolly,Maynooth,23:27,00:10,No Information,,55,0,00:10,00:00,00:10,00:00,Northbound,Train,D
+2026-12-30T23:15:51+00:00,D831,DGHDA,30 Dec 2026,Dublin Connolly,Dundalk,22:55,00:19,En Route,Arrived Howth Junction,49,7,00:03,00:04,23:56,23:57,Northbound,Train,S
+2026-12-30T23:15:51+00:00,D226,KDARE,30 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,En Route,Departed Inchicore Advance Starter,45,0,00:00,00:00,00:00,00:00,To Kildare,Train,D
+2026-12-30T23:15:51+00:00,A230,CORK,30 Dec 2026,Dublin Heuston,Cork,21:00,23:39,En Route,Departed Killarney Junction,21,-3,23:36,00:00,23:39,00:00,To Cork,Train,D
+2026-12-30T23:15:51+00:00,P580,CORK,30 Dec 2026,Midleton,Cork,23:15,23:38,No Information,,23,0,23:38,00:00,23:38,00:00,To Cork,Train,D
+2026-12-30T23:15:51+00:00,A730,GALWY,30 Dec 2026,Dublin Heuston,Galway,20:30,23:06,En Route,Departed Oranmore,1,10,23:16,00:00,23:06,00:00,To Galway,Train,D
