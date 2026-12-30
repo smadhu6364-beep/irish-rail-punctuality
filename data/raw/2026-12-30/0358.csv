@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-30T03:58:43+00:00,A703,GALWY,30 Dec 2026,Galway,Dublin Heuston,05:25,07:59,No Information,,87,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
