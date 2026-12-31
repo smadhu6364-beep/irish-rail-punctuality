@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-31T00:16:07+00:00,E714,CNLLY,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,,Arrived Dublin Connolly,4,-2,00:20,00:00,00:22,00:00,Northbound,DART,D
+2026-12-31T00:16:07+00:00,E713,CNLLY,30 Dec 2026,Howth,Dublin Connolly,23:59,00:26,En Route,Arrived Killester,9,-1,00:25,00:00,00:26,00:00,Southbound,DART,D
+2026-12-31T00:16:07+00:00,E118,BRAY,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Departed Woodbrook,2,1,00:17,00:18,00:16,00:17,Southbound,DART,S
+2026-12-31T00:16:07+00:00,D833,DGHDA,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Malahide,36,0,00:51,00:52,00:51,00:52,To Dundalk,Train,S
