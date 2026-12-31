@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-31T00:46:15+00:00,D833,DGHDA,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Laytown,7,1,00:52,00:53,00:51,00:52,To Dundalk,Train,S
