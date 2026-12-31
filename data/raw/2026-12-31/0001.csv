@@ -1,0 +1,15 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-31T00:01:03+00:00,E712,CNLLY,30 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Departed Tara Street,1,0,00:02,00:00,00:02,00:00,Northbound,DART,D
+2026-12-31T00:01:03+00:00,E714,CNLLY,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Arrived Booterstown,22,1,00:23,00:00,00:22,00:00,Northbound,DART,D
+2026-12-31T00:01:03+00:00,E711,CNLLY,30 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,En Route,Departed Clontarf Road,1,-1,00:02,00:00,00:03,00:00,Southbound,DART,D
+2026-12-31T00:01:03+00:00,E713,CNLLY,30 Dec 2026,Howth,Dublin Connolly,23:59,00:26,En Route,Departed Howth,25,0,00:26,00:00,00:26,00:00,Southbound,DART,D
+2026-12-31T00:01:03+00:00,E714,PERSE,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Arrived Booterstown,12,0,00:12,00:13,00:12,00:13,Northbound,DART,S
+2026-12-31T00:01:03+00:00,E714,TARA,30 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Arrived Booterstown,15,1,00:15,00:16,00:14,00:15,Northbound,DART,S
+2026-12-31T00:01:03+00:00,E248,BRAY,30 Dec 2026,Howth,Bray,22:46,00:01,,Arrived Bray,3,3,00:04,00:00,00:01,00:00,Southbound,DART,D
+2026-12-31T00:01:03+00:00,E118,BRAY,30 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Glenageary,16,0,00:16,00:17,00:16,00:17,Southbound,DART,S
+2026-12-31T00:01:03+00:00,E933,HOWTH,30 Dec 2026,Bray,Howth,22:57,00:11,En Route,Arrived Howth Junction,11,1,00:12,00:00,00:11,00:00,Northbound,DART,D
+2026-12-31T00:01:03+00:00,D833,MHIDE,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Raheny,12,0,00:12,00:13,00:13,00:13,To Dundalk,Train,S
+2026-12-31T00:01:03+00:00,D935,MYNTH,30 Dec 2026,Dublin Connolly,Maynooth,23:27,00:10,En Route,Arrived Leixlip (Confey),12,3,00:13,00:00,00:10,00:00,Northbound,Train,D
+2026-12-31T00:01:03+00:00,D831,DGHDA,30 Dec 2026,Dublin Connolly,Dundalk,22:55,00:19,En Route,Departed Laytown,4,8,00:04,00:05,23:56,23:57,Northbound,Train,S
+2026-12-31T00:01:03+00:00,D833,DGHDA,30 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,En Route,Departed Raheny,50,-1,00:50,00:51,00:51,00:52,To Dundalk,Train,S
+2026-12-31T00:01:03+00:00,D226,KDARE,30 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,,Arrived Kildare,0,1,00:01,00:00,00:00,00:00,To Kildare,Train,D
