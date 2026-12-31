@@ -1,0 +1,25 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2026-12-31T23:53:58+00:00,E712,CNLLY,31 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Arrived Tara Street,7,-2,00:00,00:00,00:02,00:00,Northbound,DART,D
+2026-12-31T23:53:58+00:00,E714,CNLLY,31 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Arrived Salthill and Monkstown,29,0,00:22,00:00,00:22,00:00,Northbound,DART,D
+2026-12-31T23:53:58+00:00,E711,CNLLY,31 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,En Route,Departed Raheny,14,4,00:07,00:00,00:03,00:00,Southbound,DART,D
+2026-12-31T23:53:58+00:00,E713,CNLLY,31 Dec 2026,Howth,Dublin Connolly,23:59,00:26,No Information,,33,0,00:26,00:00,00:26,00:00,Southbound,DART,D
+2026-12-31T23:53:58+00:00,B230,CNLLY,01 Jan 2027,Dublin Pearse,Kildare,00:50,01:59,No Information,,63,0,00:55,00:56,00:55,00:56,To Kildare,ICR,S
+2026-12-31T23:53:58+00:00,E714,PERSE,31 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Arrived Salthill and Monkstown,19,-1,00:11,00:12,00:12,00:13,Northbound,DART,S
+2026-12-31T23:53:58+00:00,B950,PERSE,01 Jan 2027,Dublin Pearse,Maynooth,01:20,02:07,No Information,,87,0,00:00,01:20,00:00,01:20,Northbound,ICR,O
+2026-12-31T23:53:58+00:00,B230,PERSE,01 Jan 2027,Dublin Pearse,Kildare,00:50,01:59,No Information,,57,0,00:00,00:50,00:00,00:50,To Kildare,ICR,O
+2026-12-31T23:53:58+00:00,E712,TARA,31 Dec 2026,Bray,Dublin Connolly,23:12,00:02,En Route,Arrived Tara Street,1,-2,23:53,23:54,23:55,23:56,Northbound,DART,S
+2026-12-31T23:53:58+00:00,E714,TARA,31 Dec 2026,Greystones,Dublin Connolly,23:20,00:22,En Route,Arrived Salthill and Monkstown,21,-1,00:13,00:14,00:14,00:15,Northbound,DART,S
+2026-12-31T23:53:58+00:00,B950,TARA,01 Jan 2027,Dublin Pearse,Maynooth,01:20,02:07,No Information,,89,0,01:21,01:22,01:21,01:22,Northbound,ICR,S
+2026-12-31T23:53:58+00:00,B230,TARA,01 Jan 2027,Dublin Pearse,Kildare,00:50,01:59,No Information,,59,0,00:51,00:52,00:51,00:52,To Kildare,ICR,S
+2026-12-31T23:53:58+00:00,E248,BRAY,31 Dec 2026,Howth,Bray,22:46,00:01,En Route,Departed Woodbrook,6,-2,23:59,00:00,00:01,00:00,Southbound,DART,D
+2026-12-31T23:53:58+00:00,E118,BRAY,31 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Salthill and Monkstown,24,0,00:16,00:17,00:16,00:17,Southbound,DART,S
+2026-12-31T23:53:58+00:00,E118,DLERY,31 Dec 2026,Malahide,Greystones,23:03,00:30,En Route,Arrived Salthill and Monkstown,2,0,23:55,23:55,23:55,23:55,Southbound,DART,S
+2026-12-31T23:53:58+00:00,E933,HOWTH,31 Dec 2026,Bray,Howth,22:57,00:11,En Route,Arrived Harmonstown,18,0,00:11,00:00,00:11,00:00,Northbound,DART,D
+2026-12-31T23:53:58+00:00,E713,HOWTH,31 Dec 2026,Howth,Dublin Connolly,23:59,00:26,No Information,,6,0,00:00,23:59,00:00,23:59,Southbound,DART,O
+2026-12-31T23:53:58+00:00,E834,MHIDE,31 Dec 2026,Greystones,Malahide,22:31,23:57,,Arrived Malahide,4,0,23:57,00:00,23:57,00:00,Northbound,DART,D
+2026-12-31T23:53:58+00:00,D833,MHIDE,31 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,,Arrived Dundalk,20,0,00:13,00:13,00:13,00:13,To Dundalk,Train,S
+2026-12-31T23:53:58+00:00,D935,MYNTH,31 Dec 2026,Dublin Connolly,Maynooth,23:27,00:10,En Route,Departed Navan Road Parkway,27,10,00:20,00:00,00:10,00:00,Northbound,Train,D
+2026-12-31T23:53:58+00:00,D831,DGHDA,31 Dec 2026,Dublin Connolly,Dundalk,22:55,00:19,En Route,Departed Laytown,4,0,23:56,23:57,23:56,23:57,Northbound,Train,S
+2026-12-31T23:53:58+00:00,D833,DGHDA,31 Dec 2026,Grand Canal Dock,Dundalk,23:45,01:14,,Arrived Dundalk,59,0,00:51,00:52,00:51,00:52,To Dundalk,Train,S
+2026-12-31T23:53:58+00:00,D226,KDARE,31 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,En Route,Departed Newbridge,6,-1,23:59,00:00,00:00,00:00,To Kildare,Train,D
+2026-12-31T23:53:58+00:00,P541,CORK,31 Dec 2026,Cobh,Cork,23:30,23:55,No Information,,2,0,23:55,00:00,23:55,00:00,To Cork,Train,D
