@@ -1,0 +1,73 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T22:16:46+00:00,D926,CNLLY,01 Jan 2027,Dublin Connolly,Maynooth,22:17,23:00,No Information,,1,0,00:00,22:17,00:00,22:17,Northbound,Train,O
+2027-01-01T22:16:46+00:00,E921,CNLLY,01 Jan 2027,Greystones,Howth,21:34,23:02,En Route,Arrived Sydney Parade,17,0,22:32,22:33,22:32,22:33,Northbound,DART,S
+2027-01-01T22:16:46+00:00,D827,CNLLY,01 Jan 2027,Dublin Connolly,Drogheda,22:40,23:41,No Information,,24,0,00:00,22:40,00:00,22:40,Northbound,Train,O
+2027-01-01T22:16:46+00:00,E822,CNLLY,01 Jan 2027,Bray,Malahide,22:05,23:20,En Route,Arrived Dalkey,36,-1,22:51,22:52,22:52,22:53,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E922,CNLLY,01 Jan 2027,Greystones,Howth,22:24,23:49,No Information,,67,0,23:22,23:23,23:22,23:23,Northbound,DART,S
+2027-01-01T22:16:46+00:00,D927,CNLLY,01 Jan 2027,Dublin Connolly,Maynooth,23:27,00:10,No Information,,71,0,00:00,23:27,00:00,23:27,Northbound,Train,O
+2027-01-01T22:16:46+00:00,A915,CNLLY,01 Jan 2027,Sligo,Dublin Connolly,19:05,22:07,,Arrived Dublin Connolly,1,10,22:17,00:00,22:07,00:00,Southbound,Train,D
+2027-01-01T22:16:46+00:00,E139,CNLLY,01 Jan 2027,Howth,Greystones,22:05,23:31,En Route,Departed Kilbarrack,16,1,22:31,22:32,22:30,22:31,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E240,CNLLY,01 Jan 2027,Malahide,Bray,22:24,23:40,No Information,,35,0,22:50,22:51,22:50,22:51,Southbound,DART,S
+2027-01-01T22:16:46+00:00,P768,CNLLY,01 Jan 2027,Maynooth,Dublin Connolly,22:09,22:53,En Route,Arrived Leixlip (Louisa Bridge),38,1,22:54,00:00,22:53,00:00,Southbound,Train,D
+2027-01-01T22:16:46+00:00,E141,CNLLY,01 Jan 2027,Howth,Greystones,22:45,00:11,No Information,,55,0,23:10,23:11,23:10,23:11,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E242,CNLLY,01 Jan 2027,Howth,Bray,23:15,00:30,No Information,,85,0,23:40,23:41,23:40,23:41,Southbound,DART,S
+2027-01-01T22:16:46+00:00,P600,CNLLY,01 Jan 2027,Drogheda,Grand Canal Dock,22:00,23:06,En Route,Departed Gormanston,45,4,23:00,23:01,22:56,22:57,To Grand Canal Dock,Train,S
+2027-01-01T22:16:46+00:00,E921,PERSE,01 Jan 2027,Greystones,Howth,21:34,23:02,En Route,Arrived Sydney Parade,11,0,22:26,22:27,22:26,22:27,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E822,PERSE,01 Jan 2027,Bray,Malahide,22:05,23:20,En Route,Arrived Dalkey,29,-2,22:44,22:45,22:46,22:47,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E922,PERSE,01 Jan 2027,Greystones,Howth,22:24,23:49,No Information,,61,0,23:16,23:17,23:16,23:17,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E139,PERSE,01 Jan 2027,Howth,Greystones,22:05,23:31,En Route,Departed Kilbarrack,21,1,22:36,22:37,22:35,22:36,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E240,PERSE,01 Jan 2027,Malahide,Bray,22:24,23:40,No Information,,40,0,22:55,22:56,22:55,22:56,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E141,PERSE,01 Jan 2027,Howth,Greystones,22:45,00:11,No Information,,60,0,23:15,23:16,23:15,23:16,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E242,PERSE,01 Jan 2027,Howth,Bray,23:15,00:30,No Information,,90,0,23:45,23:46,23:45,23:46,Southbound,DART,S
+2027-01-01T22:16:46+00:00,D828,PERSE,01 Jan 2027,Grand Canal Dock,Dundalk,23:40,01:10,No Information,,87,0,23:42,23:43,23:42,23:43,To Dundalk,Train,S
+2027-01-01T22:16:46+00:00,P600,PERSE,01 Jan 2027,Drogheda,Grand Canal Dock,22:00,23:06,En Route,Departed Gormanston,50,3,23:05,23:06,23:02,23:03,To Grand Canal Dock,Train,S
+2027-01-01T22:16:46+00:00,E921,TARA,01 Jan 2027,Greystones,Howth,21:34,23:02,En Route,Arrived Sydney Parade,13,0,22:28,22:29,22:28,22:29,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E822,TARA,01 Jan 2027,Bray,Malahide,22:05,23:20,En Route,Arrived Dalkey,32,-1,22:47,22:48,22:48,22:49,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E922,TARA,01 Jan 2027,Greystones,Howth,22:24,23:49,No Information,,63,0,23:18,23:19,23:18,23:19,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E139,TARA,01 Jan 2027,Howth,Greystones,22:05,23:31,En Route,Departed Kilbarrack,19,1,22:34,22:35,22:33,22:34,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E240,TARA,01 Jan 2027,Malahide,Bray,22:24,23:40,No Information,,38,0,22:53,22:54,22:53,22:54,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E141,TARA,01 Jan 2027,Howth,Greystones,22:45,00:11,No Information,,58,0,23:13,23:14,23:13,23:14,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E242,TARA,01 Jan 2027,Howth,Bray,23:15,00:30,No Information,,88,0,23:43,23:44,23:43,23:44,Southbound,DART,S
+2027-01-01T22:16:46+00:00,D828,TARA,01 Jan 2027,Grand Canal Dock,Dundalk,23:40,01:10,No Information,,89,0,23:44,23:45,23:44,23:45,To Dundalk,Train,S
+2027-01-01T22:16:46+00:00,P600,TARA,01 Jan 2027,Drogheda,Grand Canal Dock,22:00,23:06,En Route,Departed Gormanston,48,3,23:03,23:04,23:00,23:01,To Grand Canal Dock,Train,S
+2027-01-01T22:16:46+00:00,A729,HSTON,01 Jan 2027,Galway,Dublin Heuston,19:25,22:13,En Route,Departed Park West and Cherry Orchard,5,8,22:21,00:00,22:13,00:00,To Dublin Heuston,Train,D
+2027-01-01T22:16:46+00:00,P227,HSTON,01 Jan 2027,Portlaoise,Dublin Heuston,21:30,22:43,En Route,Departed Newbridge,35,8,22:51,00:00,22:43,00:00,To Dublin Heuston,Train,D
+2027-01-01T22:16:46+00:00,A231,HSTON,01 Jan 2027,Cork,Dublin Heuston,20:25,23:01,En Route,Departed PL101,49,4,23:05,00:00,23:01,00:00,To Dublin Heuston,Train,D
+2027-01-01T22:16:46+00:00,A731,HSTON,01 Jan 2027,Galway,Dublin Heuston,20:50,23:35,En Route,Departed Athlone,86,7,23:42,00:00,23:35,00:00,To Dublin Heuston,Train,D
+2027-01-01T22:16:46+00:00,E922,BRAY,01 Jan 2027,Greystones,Howth,22:24,23:49,No Information,,19,0,22:34,22:35,22:34,22:35,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E923,BRAY,01 Jan 2027,Greystones,Howth,22:54,00:19,No Information,,49,0,23:04,23:05,23:04,23:05,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E725,BRAY,01 Jan 2027,Bray,Dublin Connolly,23:31,00:21,No Information,,75,0,00:00,23:31,00:00,23:31,Northbound,DART,O
+2027-01-01T22:16:46+00:00,E236,BRAY,01 Jan 2027,Malahide,Bray,21:04,22:20,En Route,Departed Woodbrook,5,1,22:21,00:00,22:20,00:00,Southbound,DART,D
+2027-01-01T22:16:46+00:00,E137,BRAY,01 Jan 2027,Howth,Greystones,21:25,22:51,En Route,Arrived Dun Laoghaire,23,0,22:38,22:39,22:38,22:39,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E238,BRAY,01 Jan 2027,Malahide,Bray,21:44,23:00,En Route,Departed Dublin Pearse,43,-1,22:59,00:00,23:00,00:00,Southbound,DART,D
+2027-01-01T22:16:46+00:00,E139,BRAY,01 Jan 2027,Howth,Greystones,22:05,23:31,En Route,Departed Kilbarrack,64,1,23:19,23:20,23:18,23:19,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E240,BRAY,01 Jan 2027,Malahide,Bray,22:24,23:40,No Information,,84,0,23:40,00:00,23:40,00:00,Southbound,DART,D
+2027-01-01T22:16:46+00:00,E822,DLERY,01 Jan 2027,Bray,Malahide,22:05,23:20,En Route,Arrived Dalkey,8,-1,22:23,22:24,22:25,22:25,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E922,DLERY,01 Jan 2027,Greystones,Howth,22:24,23:49,No Information,,39,0,22:55,22:55,22:55,22:55,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E923,DLERY,01 Jan 2027,Greystones,Howth,22:54,00:19,No Information,,69,0,23:25,23:25,23:25,23:25,Northbound,DART,S
+2027-01-01T22:16:46+00:00,E238,DLERY,01 Jan 2027,Malahide,Bray,21:44,23:00,En Route,Departed Dublin Pearse,19,-1,22:35,22:35,22:36,22:36,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E139,DLERY,01 Jan 2027,Howth,Greystones,22:05,23:31,En Route,Departed Kilbarrack,41,1,22:57,22:57,22:56,22:56,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E240,DLERY,01 Jan 2027,Malahide,Bray,22:24,23:40,No Information,,60,0,23:16,23:16,23:16,23:16,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E141,DLERY,01 Jan 2027,Howth,Greystones,22:45,00:11,No Information,,80,0,23:36,23:36,23:36,23:36,Southbound,DART,S
+2027-01-01T22:16:46+00:00,E920,HOWTH,01 Jan 2027,Greystones,Howth,21:00,22:25,En Route,Arrived Howth Junction,13,4,22:29,00:00,22:25,00:00,Northbound,DART,D
+2027-01-01T22:16:46+00:00,E921,HOWTH,01 Jan 2027,Greystones,Howth,21:34,23:02,En Route,Arrived Sydney Parade,47,1,23:03,00:00,23:02,00:00,Northbound,DART,D
+2027-01-01T22:16:46+00:00,E141,HOWTH,01 Jan 2027,Howth,Greystones,22:45,00:11,No Information,,29,0,00:00,22:45,00:00,22:45,Southbound,DART,O
+2027-01-01T22:16:46+00:00,E242,HOWTH,01 Jan 2027,Howth,Bray,23:15,00:30,No Information,,59,0,00:00,23:15,00:00,23:15,Southbound,DART,O
+2027-01-01T22:16:46+00:00,D827,MHIDE,01 Jan 2027,Dublin Connolly,Drogheda,22:40,23:41,No Information,,47,0,23:03,23:03,23:03,23:03,Northbound,Train,S
+2027-01-01T22:16:46+00:00,E822,MHIDE,01 Jan 2027,Bray,Malahide,22:05,23:20,En Route,Arrived Dalkey,64,0,23:20,00:00,23:20,00:00,Northbound,DART,D
+2027-01-01T22:16:46+00:00,E240,MHIDE,01 Jan 2027,Malahide,Bray,22:24,23:40,No Information,,8,0,00:00,22:24,00:00,22:24,Southbound,DART,O
+2027-01-01T22:16:46+00:00,E721,MHIDE,01 Jan 2027,Malahide,Dublin Connolly,23:35,00:04,No Information,,79,0,00:00,23:35,00:00,23:35,Southbound,DART,O
+2027-01-01T22:16:46+00:00,P600,MHIDE,01 Jan 2027,Drogheda,Grand Canal Dock,22:00,23:06,En Route,Departed Gormanston,25,4,22:40,22:41,22:36,22:37,To Grand Canal Dock,Train,S
+2027-01-01T22:16:46+00:00,D926,MYNTH,01 Jan 2027,Dublin Connolly,Maynooth,22:17,23:00,No Information,,44,0,23:00,00:00,23:00,00:00,Northbound,Train,D
+2027-01-01T22:16:46+00:00,P770,MYNTH,01 Jan 2027,Maynooth,Dublin Connolly,23:10,23:54,No Information,,54,0,00:00,23:10,00:00,23:10,Southbound,Train,O
+2027-01-01T22:16:46+00:00,D825,DGHDA,01 Jan 2027,Dublin Connolly,Dundalk,21:25,22:48,En Route,Departed Mosney,11,1,22:26,22:27,22:25,22:26,Northbound,Train,S
+2027-01-01T22:16:46+00:00,D827,DGHDA,01 Jan 2027,Dublin Connolly,Drogheda,22:40,23:41,No Information,,85,0,23:41,00:00,23:41,00:00,Northbound,Train,D
+2027-01-01T22:16:46+00:00,A731,KDARE,01 Jan 2027,Galway,Dublin Heuston,20:50,23:35,En Route,Departed Athlone,54,7,23:09,23:10,23:02,23:03,To Dublin Heuston,Train,S
+2027-01-01T22:16:46+00:00,D540,CORK,01 Jan 2027,Mallow,Cork,22:30,22:55,No Information,,39,0,22:55,00:00,22:55,00:00,To Cork,Train,D
+2027-01-01T22:16:46+00:00,P539,CORK,01 Jan 2027,Cobh,Cork,22:30,22:55,No Information,,39,0,22:55,00:00,22:55,00:00,To Cork,Train,D
+2027-01-01T22:16:46+00:00,A230,CORK,01 Jan 2027,Dublin Heuston,Cork,21:00,23:39,En Route,Departed Thurles,81,-2,23:37,00:00,23:39,00:00,To Cork,Train,D
+2027-01-01T22:16:46+00:00,P580,CORK,01 Jan 2027,Midleton,Cork,23:15,23:38,No Information,,82,0,23:38,00:00,23:38,00:00,To Cork,Train,D
+2027-01-01T22:16:46+00:00,P540,CORK,01 Jan 2027,Cork,Mallow,23:00,23:24,No Information,,44,0,00:00,23:00,00:00,23:00,To Mallow,Train,O
+2027-01-01T22:16:46+00:00,D580,CORK,01 Jan 2027,Cork,Midleton,22:45,23:08,No Information,,29,0,00:00,22:45,00:00,22:45,To Midleton,Train,O
+2027-01-01T22:16:46+00:00,A730,GALWY,01 Jan 2027,Dublin Heuston,Galway,20:30,23:06,En Route,Departed Athlone Midland Yard,54,4,23:10,00:00,23:06,00:00,To Galway,Train,D
+2027-01-01T22:16:46+00:00,A452,LMRCK,01 Jan 2027,Limerick Junction,Limerick,22:40,23:07,No Information,,51,0,23:07,00:00,23:07,00:00,To Limerick,Train,D
