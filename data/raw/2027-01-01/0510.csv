@@ -1,0 +1,4 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T05:10:13+00:00,P200,KDARE,01 Jan 2027,Portlaoise,Dublin Heuston,05:30,06:42,No Information,,44,0,05:53,05:54,05:53,05:54,To Dublin Heuston,Train,S
+2027-01-01T05:10:13+00:00,A705,GALWY,01 Jan 2027,Galway,Dublin Heuston,06:25,08:47,No Information,,75,0,00:00,06:25,00:00,06:25,To Dublin Heuston,Train,O
+2027-01-01T05:10:13+00:00,A403,LMRCK,01 Jan 2027,Limerick,Dublin Heuston,06:40,08:55,No Information,,90,0,00:00,06:40,00:00,06:40,To Dublin Heuston,Train,O
