@@ -1,0 +1,8 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T05:40:19+00:00,A202,HSTON,01 Jan 2027,Dublin Heuston,Cork,07:00,09:35,No Information,,80,0,00:00,07:00,00:00,07:00,To Cork,Train,O
+2027-01-01T05:40:19+00:00,P200,HSTON,01 Jan 2027,Portlaoise,Dublin Heuston,05:30,06:42,En Route,Arrived Monasterevin,62,0,06:42,00:00,06:42,00:00,To Dublin Heuston,Train,D
+2027-01-01T05:40:19+00:00,P200,KDARE,01 Jan 2027,Portlaoise,Dublin Heuston,05:30,06:42,En Route,Arrived Monasterevin,10,-4,05:49,05:50,05:53,05:54,To Dublin Heuston,Train,S
+2027-01-01T05:40:19+00:00,A205,CORK,01 Jan 2027,Cork,Dublin Heuston,07:00,09:28,No Information,,80,0,00:00,07:00,00:00,07:00,To Dublin Heuston,Train,O
+2027-01-01T05:40:19+00:00,A705,GALWY,01 Jan 2027,Galway,Dublin Heuston,06:25,08:47,No Information,,45,0,00:00,06:25,00:00,06:25,To Dublin Heuston,Train,O
+2027-01-01T05:40:19+00:00,A403,LMRCK,01 Jan 2027,Limerick,Dublin Heuston,06:40,08:55,No Information,,60,0,00:00,06:40,00:00,06:40,To Dublin Heuston,Train,O
+2027-01-01T05:40:19+00:00,B421,LMRCK,01 Jan 2027,Limerick,Ennis,06:50,07:29,No Information,,70,0,00:00,06:50,00:00,06:50,To Ennis,Train,O
