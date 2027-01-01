@@ -1,0 +1,28 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T07:25:41+00:00,D900,CNLLY,01 Jan 2027,Dublin Connolly,Maynooth,08:47,09:30,No Information,,82,0,00:00,08:47,00:00,08:47,Northbound,Train,O
+2027-01-01T07:25:41+00:00,P700,CNLLY,01 Jan 2027,Drogheda,Dublin Connolly,07:40,08:42,No Information,,77,0,08:42,00:00,08:42,00:00,Southbound,Train,D
+2027-01-01T07:25:41+00:00,P740,CNLLY,01 Jan 2027,Maynooth,Dublin Connolly,08:07,08:53,No Information,,88,0,08:53,00:00,08:53,00:00,Southbound,Train,D
+2027-01-01T07:25:41+00:00,P205,HSTON,01 Jan 2027,Portlaoise,Dublin Heuston,07:15,08:28,En Route,Arrived Portarlington,63,0,08:28,00:00,08:28,00:00,To Dublin Heuston,Train,D
+2027-01-01T07:25:41+00:00,A705,HSTON,01 Jan 2027,Galway,Dublin Heuston,06:25,08:47,En Route,Arrived Athlone,81,-1,08:46,00:00,08:47,00:00,To Dublin Heuston,Train,D
+2027-01-01T07:25:41+00:00,A403,HSTON,01 Jan 2027,Limerick,Dublin Heuston,06:40,08:55,En Route,Departed Thurles,88,-2,08:53,00:00,08:55,00:00,To Dublin Heuston,Train,D
+2027-01-01T07:25:41+00:00,D203,HSTON,01 Jan 2027,Dublin Heuston,Portlaoise,08:20,09:32,No Information,,55,0,00:00,08:20,00:00,08:20,To Portlaoise,Train,O
+2027-01-01T07:25:41+00:00,A812,HSTON,01 Jan 2027,Dublin Heuston,Westport,07:35,11:02,No Information,,10,0,00:00,07:35,00:00,07:35,To Westport,Train,O
+2027-01-01T07:25:41+00:00,E802,BRAY,01 Jan 2027,Bray,Malahide,08:51,10:06,No Information,,86,0,00:00,08:51,00:00,08:51,Northbound,DART,O
+2027-01-01T07:25:41+00:00,P700,MHIDE,01 Jan 2027,Drogheda,Dublin Connolly,07:40,08:42,No Information,,54,0,08:18,08:19,08:18,08:19,Southbound,Train,S
+2027-01-01T07:25:41+00:00,P740,MYNTH,01 Jan 2027,Maynooth,Dublin Connolly,08:07,08:53,No Information,,42,0,00:00,08:07,00:00,08:07,Southbound,Train,O
+2027-01-01T07:25:41+00:00,P700,DGHDA,01 Jan 2027,Drogheda,Dublin Connolly,07:40,08:42,No Information,,15,0,00:00,07:40,00:00,07:40,Southbound,Train,O
+2027-01-01T07:25:41+00:00,P702,DGHDA,01 Jan 2027,Drogheda,Dublin Connolly,08:43,09:43,No Information,,78,0,00:00,08:43,00:00,08:43,Southbound,Train,O
+2027-01-01T07:25:41+00:00,P205,KDARE,01 Jan 2027,Portlaoise,Dublin Heuston,07:15,08:28,En Route,Arrived Portarlington,17,2,07:41,07:42,07:39,07:40,To Dublin Heuston,Train,S
+2027-01-01T07:25:41+00:00,A705,KDARE,01 Jan 2027,Galway,Dublin Heuston,06:25,08:47,En Route,Arrived Athlone,51,-2,08:14,08:16,08:17,08:18,To Dublin Heuston,Train,S
+2027-01-01T07:25:41+00:00,A403,KDARE,01 Jan 2027,Limerick,Dublin Heuston,06:40,08:55,En Route,Departed Thurles,58,-1,08:21,08:23,08:23,08:24,To Dublin Heuston,Train,S
+2027-01-01T07:25:41+00:00,A502,KDARE,01 Jan 2027,Dublin Heuston,Waterford,07:20,09:45,En Route,Departed Inchicore Advance Starter,24,1,07:48,07:49,07:47,07:48,To Waterford,Train,S
+2027-01-01T07:25:41+00:00,A812,KDARE,01 Jan 2027,Dublin Heuston,Westport,07:35,11:02,No Information,,36,0,07:59,08:01,07:59,08:01,To Westport,Train,S
+2027-01-01T07:25:41+00:00,D507,CORK,01 Jan 2027,Cork,Cobh,08:00,08:26,No Information,,35,0,00:00,08:00,00:00,08:00,To Cobh,Train,O
+2027-01-01T07:25:41+00:00,P509,CORK,01 Jan 2027,Cobh,Cork,08:30,08:55,No Information,,90,0,08:55,00:00,08:55,00:00,To Cork,Train,D
+2027-01-01T07:25:41+00:00,D555,CORK,01 Jan 2027,Cork,Midleton,08:15,08:38,No Information,,50,0,00:00,08:15,00:00,08:15,To Midleton,Train,O
+2027-01-01T07:25:41+00:00,A707,GALWY,01 Jan 2027,Galway,Dublin Heuston,07:30,09:59,No Information,,5,0,00:00,07:30,00:00,07:30,To Dublin Heuston,Train,O
+2027-01-01T07:25:41+00:00,A742,GALWY,01 Jan 2027,Athlone,Galway,07:30,08:36,No Information,,71,0,08:36,00:00,08:36,00:00,To Galway,Train,D
+2027-01-01T07:25:41+00:00,A405,LMRCK,01 Jan 2027,Limerick,Dublin Heuston,07:45,09:53,No Information,,20,0,00:00,07:45,00:00,07:45,To Dublin Heuston,Train,O
+2027-01-01T07:25:41+00:00,A407,LMRCK,01 Jan 2027,Limerick,Dublin Heuston,08:55,10:58,No Information,,90,0,00:00,08:55,00:00,08:55,To Dublin Heuston,Train,O
+2027-01-01T07:25:41+00:00,A470,LMRCK,01 Jan 2027,Limerick,Ennis,08:40,09:19,No Information,,75,0,00:00,08:40,00:00,08:40,To Ennis,Train,O
+2027-01-01T07:25:41+00:00,B422,LMRCK,01 Jan 2027,Ennis,Limerick,07:45,08:25,No Information,,60,0,08:25,00:00,08:25,00:00,To Limerick,Train,D
