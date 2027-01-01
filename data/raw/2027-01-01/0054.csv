@@ -1,0 +1,20 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T00:54:10+00:00,B950,CNLLY,01 Jan 2027,Dublin Pearse,Maynooth,01:20,02:07,No Information,,31,0,01:24,01:25,01:24,01:25,Northbound,Train,S
+2027-01-01T00:54:10+00:00,E962,CNLLY,01 Jan 2027,Dublin Pearse,Howth,01:30,02:01,No Information,,41,0,01:34,01:35,01:34,01:35,Northbound,DART,S
+2027-01-01T00:54:10+00:00,B100,CNLLY,01 Jan 2027,Dublin Pearse,Dundalk,01:40,03:11,No Information,,53,0,01:46,01:47,01:46,01:47,Northbound,Train,S
+2027-01-01T00:54:10+00:00,E162,CNLLY,01 Jan 2027,Dublin Connolly,Greystones,01:35,02:30,No Information,,41,0,00:00,01:35,00:00,01:35,Southbound,DART,O
+2027-01-01T00:54:10+00:00,B230,CNLLY,01 Jan 2027,Dublin Pearse,Kildare,00:50,01:59,En Route,Departed Tara Street,2,0,00:55,00:56,00:55,00:56,To Kildare,Train,S
+2027-01-01T00:54:10+00:00,B950,PERSE,01 Jan 2027,Dublin Pearse,Maynooth,01:20,02:07,No Information,,26,0,00:00,01:20,00:00,01:20,Northbound,Train,O
+2027-01-01T00:54:10+00:00,E962,PERSE,01 Jan 2027,Dublin Pearse,Howth,01:30,02:01,No Information,,36,0,00:00,01:30,00:00,01:30,Northbound,DART,O
+2027-01-01T00:54:10+00:00,B100,PERSE,01 Jan 2027,Dublin Pearse,Dundalk,01:40,03:11,No Information,,46,0,00:00,01:40,00:00,01:40,Northbound,Train,O
+2027-01-01T00:54:10+00:00,E162,PERSE,01 Jan 2027,Dublin Connolly,Greystones,01:35,02:30,No Information,,45,0,01:38,01:39,01:38,01:39,Southbound,DART,S
+2027-01-01T00:54:10+00:00,B950,TARA,01 Jan 2027,Dublin Pearse,Maynooth,01:20,02:07,No Information,,28,0,01:21,01:22,01:21,01:22,Northbound,Train,S
+2027-01-01T00:54:10+00:00,E962,TARA,01 Jan 2027,Dublin Pearse,Howth,01:30,02:01,No Information,,38,0,01:31,01:32,01:31,01:32,Northbound,DART,S
+2027-01-01T00:54:10+00:00,B100,TARA,01 Jan 2027,Dublin Pearse,Dundalk,01:40,03:11,No Information,,49,0,01:42,01:43,01:42,01:43,Northbound,Train,S
+2027-01-01T00:54:10+00:00,E162,TARA,01 Jan 2027,Dublin Connolly,Greystones,01:35,02:30,No Information,,43,0,01:36,01:37,01:36,01:37,Southbound,DART,S
+2027-01-01T00:54:10+00:00,E162,BRAY,01 Jan 2027,Dublin Connolly,Greystones,01:35,02:30,No Information,,85,0,02:18,02:19,02:18,02:19,Southbound,DART,S
+2027-01-01T00:54:10+00:00,E162,DLERY,01 Jan 2027,Dublin Connolly,Greystones,01:35,02:30,No Information,,65,0,01:58,01:59,01:58,01:59,Southbound,DART,S
+2027-01-01T00:54:10+00:00,E962,HOWTH,01 Jan 2027,Dublin Pearse,Howth,01:30,02:01,No Information,,67,0,02:01,00:00,02:01,00:00,Northbound,DART,D
+2027-01-01T00:54:10+00:00,B100,MHIDE,01 Jan 2027,Dublin Pearse,Dundalk,01:40,03:11,No Information,,74,0,02:08,02:08,02:08,02:08,Northbound,Train,S
+2027-01-01T00:54:10+00:00,B950,MYNTH,01 Jan 2027,Dublin Pearse,Maynooth,01:20,02:07,No Information,,73,0,02:07,00:00,02:07,00:00,Northbound,Train,D
+2027-01-01T00:54:10+00:00,B230,KDARE,01 Jan 2027,Dublin Pearse,Kildare,00:50,01:59,En Route,Departed Tara Street,65,0,01:59,00:00,01:59,00:00,To Kildare,Train,D
