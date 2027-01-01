@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T03:54:58+00:00,B232,KDARE,01 Jan 2027,Dublin Pearse,Kildare,02:50,04:01,No Information,,7,0,04:01,00:00,04:01,00:00,To Kildare,Train,D
