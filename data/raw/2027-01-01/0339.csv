@@ -1,0 +1,4 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T03:39:55+00:00,B952,MYNTH,01 Jan 2027,Dublin Pearse,Maynooth,03:05,03:54,No Information,,15,0,03:54,00:00,03:54,00:00,Northbound,Train,D
+2027-01-01T03:39:55+00:00,B102,DGHDA,01 Jan 2027,Dublin Pearse,Dundalk,02:40,04:11,No Information,,7,0,03:45,03:46,03:45,03:46,Northbound,Train,S
+2027-01-01T03:39:55+00:00,B232,KDARE,01 Jan 2027,Dublin Pearse,Kildare,02:50,04:01,No Information,,22,0,04:01,00:00,04:01,00:00,To Kildare,Train,D
