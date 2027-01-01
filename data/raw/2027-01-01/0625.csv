@@ -1,0 +1,14 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-01T06:25:29+00:00,A202,HSTON,01 Jan 2027,Dublin Heuston,Cork,07:00,09:35,No Information,,35,0,00:00,07:00,00:00,07:00,To Cork,Train,O
+2027-01-01T06:25:29+00:00,P200,HSTON,01 Jan 2027,Portlaoise,Dublin Heuston,05:30,06:42,En Route,Arrived Kishoge,17,0,06:42,00:00,06:42,00:00,To Dublin Heuston,Train,D
+2027-01-01T06:25:29+00:00,A502,HSTON,01 Jan 2027,Dublin Heuston,Waterford,07:20,09:45,No Information,,55,0,00:00,07:20,00:00,07:20,To Waterford,Train,O
+2027-01-01T06:25:29+00:00,A812,HSTON,01 Jan 2027,Dublin Heuston,Westport,07:35,11:02,No Information,,70,0,00:00,07:35,00:00,07:35,To Westport,Train,O
+2027-01-01T06:25:29+00:00,P700,DGHDA,01 Jan 2027,Drogheda,Dublin Connolly,07:40,08:42,No Information,,75,0,00:00,07:40,00:00,07:40,Southbound,Train,O
+2027-01-01T06:25:29+00:00,P205,KDARE,01 Jan 2027,Portlaoise,Dublin Heuston,07:15,08:28,No Information,,75,0,07:39,07:40,07:39,07:40,To Dublin Heuston,Train,S
+2027-01-01T06:25:29+00:00,A502,KDARE,01 Jan 2027,Dublin Heuston,Waterford,07:20,09:45,No Information,,83,0,07:47,07:48,07:47,07:48,To Waterford,Train,S
+2027-01-01T06:25:29+00:00,A205,CORK,01 Jan 2027,Cork,Dublin Heuston,07:00,09:28,No Information,,35,0,00:00,07:00,00:00,07:00,To Dublin Heuston,Train,O
+2027-01-01T06:25:29+00:00,A707,GALWY,01 Jan 2027,Galway,Dublin Heuston,07:30,09:59,No Information,,65,0,00:00,07:30,00:00,07:30,To Dublin Heuston,Train,O
+2027-01-01T06:25:29+00:00,A403,LMRCK,01 Jan 2027,Limerick,Dublin Heuston,06:40,08:55,No Information,,15,0,00:00,06:40,00:00,06:40,To Dublin Heuston,Train,O
+2027-01-01T06:25:29+00:00,A405,LMRCK,01 Jan 2027,Limerick,Dublin Heuston,07:45,09:53,No Information,,80,0,00:00,07:45,00:00,07:45,To Dublin Heuston,Train,O
+2027-01-01T06:25:29+00:00,B421,LMRCK,01 Jan 2027,Limerick,Ennis,06:50,07:29,No Information,,25,0,00:00,06:50,00:00,06:50,To Ennis,Train,O
+2027-01-01T06:25:29+00:00,A425,LMRCK,01 Jan 2027,Limerick,Limerick Junction,07:25,07:59,No Information,,60,0,00:00,07:25,00:00,07:25,To Limerick Junction,Train,O
