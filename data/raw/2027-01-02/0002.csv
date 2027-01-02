@@ -1,0 +1,12 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-02T00:02:14+00:00,E725,CNLLY,01 Jan 2027,Bray,Dublin Connolly,23:31,00:21,En Route,Departed Booterstown,20,1,00:22,00:00,00:21,00:00,Northbound,DART,D
+2027-01-02T00:02:14+00:00,E721,CNLLY,01 Jan 2027,Malahide,Dublin Connolly,23:35,00:04,,Arrived Dublin Connolly,0,-2,00:02,00:00,00:04,00:00,Southbound,DART,D
+2027-01-02T00:02:14+00:00,E722,CNLLY,01 Jan 2027,Howth,Dublin Connolly,23:55,00:22,En Route,Departed Bayside,21,1,00:23,00:00,00:22,00:00,Southbound,DART,D
+2027-01-02T00:02:14+00:00,E725,PERSE,01 Jan 2027,Bray,Dublin Connolly,23:31,00:21,En Route,Departed Booterstown,12,1,00:13,00:14,00:12,00:13,Northbound,DART,S
+2027-01-02T00:02:14+00:00,E725,TARA,01 Jan 2027,Bray,Dublin Connolly,23:31,00:21,En Route,Departed Booterstown,14,1,00:15,00:16,00:14,00:15,Northbound,DART,S
+2027-01-02T00:02:14+00:00,E242,BRAY,01 Jan 2027,Howth,Bray,23:15,00:30,En Route,Arrived Blackrock,31,3,00:33,00:00,00:30,00:00,Southbound,DART,D
+2027-01-02T00:02:14+00:00,E242,DLERY,01 Jan 2027,Howth,Bray,23:15,00:30,En Route,Arrived Blackrock,6,2,00:08,00:08,00:06,00:06,Southbound,DART,S
+2027-01-02T00:02:14+00:00,E923,HOWTH,01 Jan 2027,Greystones,Howth,22:54,00:19,En Route,Departed Killester,18,1,00:20,00:00,00:19,00:00,Northbound,DART,D
+2027-01-02T00:02:14+00:00,D828,MHIDE,01 Jan 2027,Grand Canal Dock,Dundalk,23:40,01:10,En Route,Arrived Clongriffin,8,0,00:09,00:10,00:09,00:10,To Dundalk,Train,S
+2027-01-02T00:02:14+00:00,D927,MYNTH,01 Jan 2027,Dublin Connolly,Maynooth,23:27,00:10,En Route,Arrived Leixlip (Confey),12,4,00:14,00:00,00:10,00:00,Northbound,Train,D
+2027-01-02T00:02:14+00:00,D828,DGHDA,01 Jan 2027,Grand Canal Dock,Dundalk,23:40,01:10,En Route,Arrived Clongriffin,46,0,00:47,00:48,00:47,00:48,To Dundalk,Train,S
