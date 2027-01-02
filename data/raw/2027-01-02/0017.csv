@@ -1,0 +1,6 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-02T00:17:18+00:00,E725,CNLLY,01 Jan 2027,Bray,Dublin Connolly,23:31,00:21,,Arrived Dublin Connolly,2,-2,00:19,00:00,00:21,00:00,Northbound,DART,D
+2027-01-02T00:17:18+00:00,E722,CNLLY,01 Jan 2027,Howth,Dublin Connolly,23:55,00:22,En Route,Departed Clontarf Road,4,-1,00:21,00:00,00:22,00:00,Southbound,DART,D
+2027-01-02T00:17:18+00:00,E242,BRAY,01 Jan 2027,Howth,Bray,23:15,00:30,En Route,Arrived Dalkey,16,3,00:33,00:00,00:30,00:00,Southbound,DART,D
+2027-01-02T00:17:18+00:00,E923,HOWTH,01 Jan 2027,Greystones,Howth,22:54,00:19,En Route,Departed Sutton,5,3,00:22,00:00,00:19,00:00,Northbound,DART,D
+2027-01-02T00:17:18+00:00,D828,DGHDA,01 Jan 2027,Grand Canal Dock,Dundalk,23:40,01:10,En Route,Arrived Rush and Lusk,30,-1,00:46,00:47,00:47,00:48,To Dundalk,Train,S
