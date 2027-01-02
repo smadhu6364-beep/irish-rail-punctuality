@@ -1,0 +1,5 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-02T04:23:36+00:00,A100,CNLLY,02 Jan 2027,Dublin Connolly,Belfast,05:50,07:58,No Information,,87,0,00:00,05:50,00:00,05:50,Northbound,Train,O
+2027-01-02T04:23:36+00:00,A201,CORK,02 Jan 2027,Cork,Dublin Heuston,05:40,08:20,No Information,,77,0,00:00,05:40,00:00,05:40,To Dublin Heuston,Train,O
+2027-01-02T04:23:36+00:00,D550,CORK,02 Jan 2027,Cork,Midleton,05:45,06:08,No Information,,82,0,00:00,05:45,00:00,05:45,To Midleton,Train,O
+2027-01-02T04:23:36+00:00,A401,LMRCK,02 Jan 2027,Limerick,Dublin Heuston,05:25,07:54,No Information,,62,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
