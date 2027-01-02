@@ -1,0 +1,2 @@
+snapshot_utc,Traincode,Stationcode,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype
+2027-01-02T04:08:32+00:00,A401,LMRCK,02 Jan 2027,Limerick,Dublin Heuston,05:25,07:54,No Information,,77,0,00:00,05:25,00:00,05:25,To Dublin Heuston,Train,O
